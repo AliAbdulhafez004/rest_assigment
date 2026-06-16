@@ -1,0 +1,933 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite, 8 failed tests</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-API_CRUD_Suite" class="navigator-link">
+              <span class="suite-name border-failed">API CRUD Suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-API_CRUD_Suite" class="navigator-link ">
+                    <span>C:\Users\ali.hafez\eclipse-workspace\automation_assigments_practice\testng.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-API_CRUD_Suite" class="navigator-link ">
+                    <span class="test-stats">3 tests</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-API_CRUD_Suite" class="navigator-link ">
+                    <span>4 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-API_CRUD_Suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-API_CRUD_Suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-API_CRUD_Suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-API_CRUD_Suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">14 methods, 8 failed,  6 skipped,  </span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-API_CRUD_Suite" class="hide-methods failed suite-API_CRUD_Suite"> (hide)</a> <!-- hide-methods failed suite-API_CRUD_Suite -->
+                      <a href="#" panel-name="suite-API_CRUD_Suite" class="show-methods failed suite-API_CRUD_Suite"> (show)</a> <!-- show-methods failed suite-API_CRUD_Suite -->
+                    </span>
+                    <div class="method-list-content failed suite-API_CRUD_Suite">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_CRUD_Suite" title="com.automation.api.tests.order.CreateOrderTest" class="method navigator-link" hash-for-method="createOrder_returnsCreatedOrderWithValidSchema">createOrder_returnsCreatedOrderWithValidSchema</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_CRUD_Suite" title="com.automation.api.tests.negative.NegativeCasesTest" class="method navigator-link" hash-for-method="deleteOrder_withNonExistentId_returnsError">deleteOrder_withNonExistentId_returnsError</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_CRUD_Suite" title="com.automation.api.tests.negative.NegativeCasesTest" class="method navigator-link" hash-for-method="getOrders_withInvalidToken_isRejected">getOrders_withInvalidToken_isRejected</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_CRUD_Suite" title="com.automation.api.tests.negative.NegativeCasesTest" class="method navigator-link" hash-for-method="getOrders_withoutToken_isRejected">getOrders_withoutToken_isRejected</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_CRUD_Suite" title="com.automation.api.tests.negative.NegativeCasesTest" class="method navigator-link" hash-for-method="login_withWrongPassword_returns400">login_withWrongPassword_returns400</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_CRUD_Suite" title="com.automation.api.tests.negative.NegativeCasesTest" class="method navigator-link" hash-for-method="productSearch_withNoMatches_returnsEmptyResults">productSearch_withNoMatches_returnsEmptyResults</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_CRUD_Suite" title="com.automation.api.tests.chain.OrderChainTest" class="method navigator-link" hash-for-method="step1_searchProduct">step1_searchProduct</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_CRUD_Suite" title="com.automation.api.tests.chain.OrderChainTest" class="method navigator-link" hash-for-method="step4_cleanupDeletesOrder">step4_cleanupDeletesOrder</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-API_CRUD_Suite -->
+                  </li>
+                  <li>
+                    <span class="method-list-title skipped">Skipped methods</span>
+                    <span class="show-or-hide-methods skipped">
+                      <a href="#" panel-name="suite-API_CRUD_Suite" class="hide-methods skipped suite-API_CRUD_Suite"> (hide)</a> <!-- hide-methods skipped suite-API_CRUD_Suite -->
+                      <a href="#" panel-name="suite-API_CRUD_Suite" class="show-methods skipped suite-API_CRUD_Suite"> (show)</a> <!-- show-methods skipped suite-API_CRUD_Suite -->
+                    </span>
+                    <div class="method-list-content skipped suite-API_CRUD_Suite">
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_CRUD_Suite" title="com.automation.api.tests.order.DeleteOrderTest" class="method navigator-link" hash-for-method="deleteOrder_succeeds">deleteOrder_succeeds</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_CRUD_Suite" title="com.automation.api.tests.order.ReadOrderTest" class="method navigator-link" hash-for-method="getOrders_includesSeededOrderWithValidSchema">getOrders_includesSeededOrderWithValidSchema</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_CRUD_Suite" title="com.automation.api.tests.order.DeleteOrderTest" class="method navigator-link" hash-for-method="getOrders_noLongerIncludesDeletedOrder">getOrders_noLongerIncludesDeletedOrder</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_CRUD_Suite" title="com.automation.api.tests.chain.OrderChainTest" class="method navigator-link" hash-for-method="step2_createOrder">step2_createOrder</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_CRUD_Suite" title="com.automation.api.tests.chain.OrderChainTest" class="method navigator-link" hash-for-method="step3_reuseIdToFetchOrder">step3_reuseIdToFetchOrder</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_CRUD_Suite" title="com.automation.api.tests.chain.OrderChainTest" class="method navigator-link" hash-for-method="step5_verifyCleanupTookEffect">step5_verifyCleanupTookEffect</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content skipped suite-API_CRUD_Suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-API_CRUD_Suite" class="panel API_CRUD_Suite">
+          <div class="suite-API_CRUD_Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">com.automation.api.tests.negative.NegativeCasesTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="deleteOrder_withNonExistentId_returnsError">
+                  </a> <!-- deleteOrder_withNonExistentId_returnsError -->
+                  <span class="method-name">deleteOrder_withNonExistentId_returnsError</span>
+                  <div class="stack-trace">java.lang.IllegalStateException: Login failed: 302 - &lt;!DOCTYPE HTML PUBLIC &quot;-//IETF//DTD HTML 2.0//EN&quot;&gt;
+&lt;html&gt;&lt;head&gt;
+&lt;title&gt;302 Found&lt;/title&gt;
+&lt;/head&gt;&lt;body&gt;
+&lt;h1&gt;Found&lt;/h1&gt;
+&lt;p&gt;The document has moved &lt;a href=&quot;https://rahulshettyacademy.com/client/#/auth/login&quot;&gt;here&lt;/a&gt;.&lt;/p&gt;
+&lt;hr&gt;
+&lt;address&gt;Apache/2.4.52 (Ubuntu) Server at rahulshettyacademy.com Port 443&lt;/address&gt;
+&lt;/body&gt;&lt;/html&gt;
+
+	at com.automation.api.auth.SessionTokenManager.login(SessionTokenManager.java:71)
+	at com.automation.api.auth.SessionTokenManager.getToken(SessionTokenManager.java:46)
+	at com.automation.api.client.ApiClient.authenticatedRequest(ApiClient.java:24)
+	at com.automation.api.base.BaseTest.authSpec(BaseTest.java:26)
+	at com.automation.api.tests.negative.NegativeCasesTest.deleteOrder_withNonExistentId_returnsError(NegativeCasesTest.java:66)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 25 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Deleting a non-existent order ID returns a 4xx error)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="getOrders_withInvalidToken_isRejected">
+                  </a> <!-- getOrders_withInvalidToken_isRejected -->
+                  <span class="method-name">getOrders_withInvalidToken_isRejected</span>
+                  <div class="stack-trace">java.lang.AssertionError: 1 expectation failed.
+Expected status code &lt;401&gt; but was &lt;200&gt;.
+
+	at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:108)
+	at org.codehaus.groovy.runtime.callsite.CallSiteArray.defaultCallConstructor(CallSiteArray.java:57)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:263)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:512)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
+	at org.codehaus.groovy.runtime.callsite.CallSiteArray.defaultCall(CallSiteArray.java:45)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.call(AbstractCallSite.java:125)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.call(AbstractCallSite.java:139)
+	at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.groovy:696)
+	at io.restassured.internal.ResponseSpecificationImpl.this$2$validateResponseIfRequired(ResponseSpecificationImpl.groovy)
+	at org.codehaus.groovy.runtime.callsite.PlainObjectMetaMethodSite.doInvoke(PlainObjectMetaMethodSite.java:43)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite$PogoCachedMethodSiteNoUnwrapNoCoerce.invoke(PogoMetaMethodSite.java:198)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite.callCurrent(PogoMetaMethodSite.java:62)
+	at org.codehaus.groovy.runtime.callsite.CallSiteArray.defaultCallCurrent(CallSiteArray.java:49)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:171)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:185)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:135)
+	at io.restassured.specification.ResponseSpecification$statusCode$0.callCurrent(Unknown Source)
+	at org.codehaus.groovy.runtime.callsite.CallSiteArray.defaultCallCurrent(CallSiteArray.java:49)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:171)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:185)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:143)
+	at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:89)
+	at com.automation.api.tests.negative.NegativeCasesTest.getOrders_withInvalidToken_isRejected(NegativeCasesTest.java:46)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 31 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(A request with a malformed/invalid token is rejected)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="getOrders_withoutToken_isRejected">
+                  </a> <!-- getOrders_withoutToken_isRejected -->
+                  <span class="method-name">getOrders_withoutToken_isRejected</span>
+                  <div class="stack-trace">java.lang.AssertionError: 1 expectation failed.
+Expected status code &lt;401&gt; but was &lt;200&gt;.
+
+	at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:108)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:512)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.groovy:696)
+	at io.restassured.internal.ResponseSpecificationImpl.this$2$validateResponseIfRequired(ResponseSpecificationImpl.groovy)
+	at org.codehaus.groovy.runtime.callsite.PlainObjectMetaMethodSite.doInvoke(PlainObjectMetaMethodSite.java:43)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite$PogoCachedMethodSiteNoUnwrapNoCoerce.invoke(PogoMetaMethodSite.java:198)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite.callCurrent(PogoMetaMethodSite.java:62)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:185)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:135)
+	at io.restassured.specification.ResponseSpecification$statusCode$0.callCurrent(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:143)
+	at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:89)
+	at com.automation.api.tests.negative.NegativeCasesTest.getOrders_withoutToken_isRejected(NegativeCasesTest.java:35)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 31 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(A request with no Authorization header is rejected)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="login_withWrongPassword_returns400">
+                  </a> <!-- login_withWrongPassword_returns400 -->
+                  <span class="method-name">login_withWrongPassword_returns400</span>
+                  <div class="stack-trace">java.lang.AssertionError: 1 expectation failed.
+Expected status code &lt;400&gt; but was &lt;302&gt;.
+
+	at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:108)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:512)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.groovy:696)
+	at io.restassured.internal.ResponseSpecificationImpl.this$2$validateResponseIfRequired(ResponseSpecificationImpl.groovy)
+	at org.codehaus.groovy.runtime.callsite.PlainObjectMetaMethodSite.doInvoke(PlainObjectMetaMethodSite.java:43)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite$PogoCachedMethodSiteNoUnwrapNoCoerce.invoke(PogoMetaMethodSite.java:198)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite.callCurrent(PogoMetaMethodSite.java:62)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:185)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:135)
+	at io.restassured.specification.ResponseSpecification$statusCode$0.callCurrent(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:143)
+	at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:89)
+	at com.automation.api.tests.negative.NegativeCasesTest.login_withWrongPassword_returns400(NegativeCasesTest.java:23)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 31 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Login with the wrong password returns 400 with a schema-valid error body)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="productSearch_withNoMatches_returnsEmptyResults">
+                  </a> <!-- productSearch_withNoMatches_returnsEmptyResults -->
+                  <span class="method-name">productSearch_withNoMatches_returnsEmptyResults</span>
+                  <div class="stack-trace">java.lang.IllegalStateException: Login failed: 302 - &lt;!DOCTYPE HTML PUBLIC &quot;-//IETF//DTD HTML 2.0//EN&quot;&gt;
+&lt;html&gt;&lt;head&gt;
+&lt;title&gt;302 Found&lt;/title&gt;
+&lt;/head&gt;&lt;body&gt;
+&lt;h1&gt;Found&lt;/h1&gt;
+&lt;p&gt;The document has moved &lt;a href=&quot;https://rahulshettyacademy.com/client/#/auth/login&quot;&gt;here&lt;/a&gt;.&lt;/p&gt;
+&lt;hr&gt;
+&lt;address&gt;Apache/2.4.52 (Ubuntu) Server at rahulshettyacademy.com Port 443&lt;/address&gt;
+&lt;/body&gt;&lt;/html&gt;
+
+	at com.automation.api.auth.SessionTokenManager.login(SessionTokenManager.java:71)
+	at com.automation.api.auth.SessionTokenManager.getToken(SessionTokenManager.java:46)
+	at com.automation.api.client.ApiClient.authenticatedRequest(ApiClient.java:24)
+	at com.automation.api.base.BaseTest.authSpec(BaseTest.java:26)
+	at com.automation.api.tests.negative.NegativeCasesTest.productSearch_withNoMatches_returnsEmptyResults(NegativeCasesTest.java:53)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 25 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Searching for a product that doesn't exist returns an empty result set, not an error)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-API_CRUD_Suite-class-failed -->
+          <div class="suite-API_CRUD_Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">com.automation.api.tests.order.CreateOrderTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="createOrder_returnsCreatedOrderWithValidSchema">
+                  </a> <!-- createOrder_returnsCreatedOrderWithValidSchema -->
+                  <span class="method-name">createOrder_returnsCreatedOrderWithValidSchema</span>
+                  <div class="stack-trace">java.lang.IllegalStateException: Login failed: 302 - &lt;!DOCTYPE HTML PUBLIC &quot;-//IETF//DTD HTML 2.0//EN&quot;&gt;
+&lt;html&gt;&lt;head&gt;
+&lt;title&gt;302 Found&lt;/title&gt;
+&lt;/head&gt;&lt;body&gt;
+&lt;h1&gt;Found&lt;/h1&gt;
+&lt;p&gt;The document has moved &lt;a href=&quot;https://rahulshettyacademy.com/client/#/auth/login&quot;&gt;here&lt;/a&gt;.&lt;/p&gt;
+&lt;hr&gt;
+&lt;address&gt;Apache/2.4.52 (Ubuntu) Server at rahulshettyacademy.com Port 443&lt;/address&gt;
+&lt;/body&gt;&lt;/html&gt;
+
+	at com.automation.api.auth.SessionTokenManager.login(SessionTokenManager.java:71)
+	at com.automation.api.auth.SessionTokenManager.getToken(SessionTokenManager.java:46)
+	at com.automation.api.client.ApiClient.authenticatedRequest(ApiClient.java:24)
+	at com.automation.api.base.BaseTest.authSpec(BaseTest.java:26)
+	at com.automation.api.base.BaseTest.searchFirstProductId(BaseTest.java:40)
+	at com.automation.api.tests.order.CreateOrderTest.createOrder_returnsCreatedOrderWithValidSchema(CreateOrderTest.java:20)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 25 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Search a product, add it to cart, create an order: 201 + schema-valid body + a returned order ID)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-API_CRUD_Suite-class-failed -->
+          <div class="suite-API_CRUD_Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">com.automation.api.tests.chain.OrderChainTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="step1_searchProduct">
+                  </a> <!-- step1_searchProduct -->
+                  <span class="method-name">step1_searchProduct</span>
+                  <div class="stack-trace">java.lang.IllegalStateException: Login failed: 302 - &lt;!DOCTYPE HTML PUBLIC &quot;-//IETF//DTD HTML 2.0//EN&quot;&gt;
+&lt;html&gt;&lt;head&gt;
+&lt;title&gt;302 Found&lt;/title&gt;
+&lt;/head&gt;&lt;body&gt;
+&lt;h1&gt;Found&lt;/h1&gt;
+&lt;p&gt;The document has moved &lt;a href=&quot;https://rahulshettyacademy.com/client/#/auth/login&quot;&gt;here&lt;/a&gt;.&lt;/p&gt;
+&lt;hr&gt;
+&lt;address&gt;Apache/2.4.52 (Ubuntu) Server at rahulshettyacademy.com Port 443&lt;/address&gt;
+&lt;/body&gt;&lt;/html&gt;
+
+	at com.automation.api.auth.SessionTokenManager.login(SessionTokenManager.java:71)
+	at com.automation.api.auth.SessionTokenManager.getToken(SessionTokenManager.java:46)
+	at com.automation.api.client.ApiClient.authenticatedRequest(ApiClient.java:24)
+	at com.automation.api.base.BaseTest.authSpec(BaseTest.java:26)
+	at com.automation.api.base.BaseTest.searchFirstProductId(BaseTest.java:40)
+	at com.automation.api.tests.chain.OrderChainTest.step1_searchProduct(OrderChainTest.java:26)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 25 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Step 1: search for a product to order)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="step4_cleanupDeletesOrder">
+                  </a> <!-- step4_cleanupDeletesOrder -->
+                  <span class="method-name">step4_cleanupDeletesOrder</span>
+                  <div class="stack-trace">java.lang.AssertionError: No order ID was captured in step 2, nothing to clean up expected object to not be null
+	at com.automation.api.tests.chain.OrderChainTest.step4_cleanupDeletesOrder(OrderChainTest.java:53)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 27 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Step 4: cleanup - delete the order regardless of prior step outcome)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-API_CRUD_Suite-class-failed -->
+          <div class="suite-API_CRUD_Suite-class-skipped">
+            <div class="main-panel-header rounded-window-top">
+              <img src="skipped.png"/>
+              <span class="class-name">com.automation.api.tests.order.ReadOrderTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="getOrders_includesSeededOrderWithValidSchema">
+                  </a> <!-- getOrders_includesSeededOrderWithValidSchema -->
+                  <span class="method-name">getOrders_includesSeededOrderWithValidSchema</span>
+                  <div class="stack-trace">java.lang.IllegalStateException: Login failed: 302 - &lt;!DOCTYPE HTML PUBLIC &quot;-//IETF//DTD HTML 2.0//EN&quot;&gt;
+&lt;html&gt;&lt;head&gt;
+&lt;title&gt;302 Found&lt;/title&gt;
+&lt;/head&gt;&lt;body&gt;
+&lt;h1&gt;Found&lt;/h1&gt;
+&lt;p&gt;The document has moved &lt;a href=&quot;https://rahulshettyacademy.com/client/#/auth/login&quot;&gt;here&lt;/a&gt;.&lt;/p&gt;
+&lt;hr&gt;
+&lt;address&gt;Apache/2.4.52 (Ubuntu) Server at rahulshettyacademy.com Port 443&lt;/address&gt;
+&lt;/body&gt;&lt;/html&gt;
+
+	at com.automation.api.auth.SessionTokenManager.login(SessionTokenManager.java:71)
+	at com.automation.api.auth.SessionTokenManager.getToken(SessionTokenManager.java:46)
+	at com.automation.api.client.ApiClient.authenticatedRequest(ApiClient.java:24)
+	at com.automation.api.base.BaseTest.authSpec(BaseTest.java:26)
+	at com.automation.api.base.BaseTest.searchFirstProductId(BaseTest.java:40)
+	at com.automation.api.tests.order.ReadOrderTest.seedOrder(ReadOrderTest.java:18)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 23 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(GET /order/get-orders-detail returns 200, and the seeded order is present with a schema-valid shape)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-API_CRUD_Suite-class-skipped -->
+          <div class="suite-API_CRUD_Suite-class-skipped">
+            <div class="main-panel-header rounded-window-top">
+              <img src="skipped.png"/>
+              <span class="class-name">com.automation.api.tests.chain.OrderChainTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="step2_createOrder">
+                  </a> <!-- step2_createOrder -->
+                  <span class="method-name">step2_createOrder</span>
+                  <div class="stack-trace">java.lang.Throwable: Method com.automation.api.tests.chain.OrderChainTest.step2_createOrder() on instance com.automation.api.tests.chain.OrderChainTest@3fc2959f depends on not successfully finished methods 
+[com.automation.api.tests.chain.OrderChainTest.step1_searchProduct() on instance com.automation.api.tests.chain.OrderChainTest@3fc2959f]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 18 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Step 2: add to cart and create the order, capturing its ID)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="step3_reuseIdToFetchOrder">
+                  </a> <!-- step3_reuseIdToFetchOrder -->
+                  <span class="method-name">step3_reuseIdToFetchOrder</span>
+                  <div class="stack-trace">java.lang.Throwable: Method com.automation.api.tests.chain.OrderChainTest.step3_reuseIdToFetchOrder() on instance com.automation.api.tests.chain.OrderChainTest@3fc2959f depends on not successfully finished methods 
+[com.automation.api.tests.chain.OrderChainTest.step2_createOrder() on instance com.automation.api.tests.chain.OrderChainTest@3fc2959f]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 18 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Step 3: reuse the captured order ID to find it in get-orders-detail and assert it matches)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="step5_verifyCleanupTookEffect">
+                  </a> <!-- step5_verifyCleanupTookEffect -->
+                  <span class="method-name">step5_verifyCleanupTookEffect</span>
+                  <div class="stack-trace">java.lang.Throwable: Method com.automation.api.tests.chain.OrderChainTest.step5_verifyCleanupTookEffect() on instance com.automation.api.tests.chain.OrderChainTest@3fc2959f depends on not successfully finished methods 
+[com.automation.api.tests.chain.OrderChainTest.step4_cleanupDeletesOrder() on instance com.automation.api.tests.chain.OrderChainTest@3fc2959f]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 18 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Step 5: verify the cleanup actually removed the order)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-API_CRUD_Suite-class-skipped -->
+          <div class="suite-API_CRUD_Suite-class-skipped">
+            <div class="main-panel-header rounded-window-top">
+              <img src="skipped.png"/>
+              <span class="class-name">com.automation.api.tests.order.DeleteOrderTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="deleteOrder_succeeds">
+                  </a> <!-- deleteOrder_succeeds -->
+                  <span class="method-name">deleteOrder_succeeds</span>
+                  <div class="stack-trace">java.lang.IllegalStateException: Login failed: 302 - &lt;!DOCTYPE HTML PUBLIC &quot;-//IETF//DTD HTML 2.0//EN&quot;&gt;
+&lt;html&gt;&lt;head&gt;
+&lt;title&gt;302 Found&lt;/title&gt;
+&lt;/head&gt;&lt;body&gt;
+&lt;h1&gt;Found&lt;/h1&gt;
+&lt;p&gt;The document has moved &lt;a href=&quot;https://rahulshettyacademy.com/client/#/auth/login&quot;&gt;here&lt;/a&gt;.&lt;/p&gt;
+&lt;hr&gt;
+&lt;address&gt;Apache/2.4.52 (Ubuntu) Server at rahulshettyacademy.com Port 443&lt;/address&gt;
+&lt;/body&gt;&lt;/html&gt;
+
+	at com.automation.api.auth.SessionTokenManager.login(SessionTokenManager.java:71)
+	at com.automation.api.auth.SessionTokenManager.getToken(SessionTokenManager.java:46)
+	at com.automation.api.client.ApiClient.authenticatedRequest(ApiClient.java:24)
+	at com.automation.api.base.BaseTest.authSpec(BaseTest.java:26)
+	at com.automation.api.base.BaseTest.searchFirstProductId(BaseTest.java:40)
+	at com.automation.api.tests.order.DeleteOrderTest.seedOrder(DeleteOrderTest.java:18)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 23 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(DELETE /order/delete-order removes the order)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="getOrders_noLongerIncludesDeletedOrder">
+                  </a> <!-- getOrders_noLongerIncludesDeletedOrder -->
+                  <span class="method-name">getOrders_noLongerIncludesDeletedOrder</span>
+                  <div class="stack-trace">java.lang.Throwable: Method com.automation.api.tests.order.DeleteOrderTest.getOrders_noLongerIncludesDeletedOrder() on instance com.automation.api.tests.order.DeleteOrderTest@313ac989 depends on not successfully finished methods 
+[com.automation.api.tests.order.DeleteOrderTest.deleteOrder_succeeds() on instance com.automation.api.tests.order.DeleteOrderTest@313ac989]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 18 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(After deletion, the order ID no longer appears in get-orders-detail)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-API_CRUD_Suite-class-skipped -->
+        </div> <!-- panel API_CRUD_Suite -->
+        <div panel-name="test-xml-API_CRUD_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">C:\Users\ali.hafez\eclipse-workspace\automation_assigments_practice\testng.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;API CRUD Suite&quot;&gt;
+  &lt;listeners&gt;
+    &lt;listener class-name=&quot;com.automation.api.listeners.TestExecutionListener&quot;/&gt;
+  &lt;/listeners&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Order CRUD&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.automation.api.tests.order.CreateOrderTest&quot;/&gt;
+      &lt;class name=&quot;com.automation.api.tests.order.ReadOrderTest&quot;/&gt;
+      &lt;class name=&quot;com.automation.api.tests.order.DeleteOrderTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Order CRUD --&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Negative Cases&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.automation.api.tests.negative.NegativeCasesTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Negative Cases --&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Order Chain&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.automation.api.tests.chain.OrderChainTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Order Chain --&gt;
+&lt;/suite&gt; &lt;!-- API CRUD Suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-API_CRUD_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for API CRUD Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">Order CRUD (3 classes)</span>
+              </li>
+              <li>
+                <span class="test-name">Negative Cases (1 class)</span>
+              </li>
+              <li>
+                <span class="test-name">Order Chain (1 class)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-API_CRUD_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for API CRUD Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="test-group">
+              <span class="test-group-name">chain</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">step1_searchProduct</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">step2_createOrder</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">step3_reuseIdToFetchOrder</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">step4_cleanupDeletesOrder</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">step5_verifyCleanupTookEffect</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">crud</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">createOrder_returnsCreatedOrderWithValidSchema</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">deleteOrder_succeeds</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">getOrders_includesSeededOrderWithValidSchema</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">getOrders_noLongerIncludesDeletedOrder</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">negative</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">deleteOrder_withNonExistentId_returnsError</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">getOrders_withInvalidToken_isRejected</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">getOrders_withoutToken_isRejected</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">login_withWrongPassword_returns400</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">productSearch_withNoMatches_returnsEmptyResults</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">smoke</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">createOrder_returnsCreatedOrderWithValidSchema</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">deleteOrder_succeeds</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">getOrders_includesSeededOrderWithValidSchema</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-API_CRUD_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for API CRUD Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_API_CRUD_Suite');
+function tableData_API_CRUD_Suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(14);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'createOrder_returnsCreatedOrderWithValidSchema')
+data.setCell(0, 2, 'com.automation.api.tests.order.CreateOrderTest')
+data.setCell(0, 3, 2390);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'getOrders_withoutToken_isRejected')
+data.setCell(1, 2, 'com.automation.api.tests.negative.NegativeCasesTest')
+data.setCell(1, 3, 963);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'getOrders_withInvalidToken_isRejected')
+data.setCell(2, 2, 'com.automation.api.tests.negative.NegativeCasesTest')
+data.setCell(2, 3, 929);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'step1_searchProduct')
+data.setCell(3, 2, 'com.automation.api.tests.chain.OrderChainTest')
+data.setCell(3, 3, 653);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'deleteOrder_withNonExistentId_returnsError')
+data.setCell(4, 2, 'com.automation.api.tests.negative.NegativeCasesTest')
+data.setCell(4, 3, 621);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'productSearch_withNoMatches_returnsEmptyResults')
+data.setCell(5, 2, 'com.automation.api.tests.negative.NegativeCasesTest')
+data.setCell(5, 3, 608);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'login_withWrongPassword_returns400')
+data.setCell(6, 2, 'com.automation.api.tests.negative.NegativeCasesTest')
+data.setCell(6, 3, 553);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'step4_cleanupDeletesOrder')
+data.setCell(7, 2, 'com.automation.api.tests.chain.OrderChainTest')
+data.setCell(7, 3, 7);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'getOrders_includesSeededOrderWithValidSchema')
+data.setCell(8, 2, 'com.automation.api.tests.order.ReadOrderTest')
+data.setCell(8, 3, 1);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'step3_reuseIdToFetchOrder')
+data.setCell(9, 2, 'com.automation.api.tests.chain.OrderChainTest')
+data.setCell(9, 3, 1);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'deleteOrder_succeeds')
+data.setCell(10, 2, 'com.automation.api.tests.order.DeleteOrderTest')
+data.setCell(10, 3, 0);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'getOrders_noLongerIncludesDeletedOrder')
+data.setCell(11, 2, 'com.automation.api.tests.order.DeleteOrderTest')
+data.setCell(11, 3, 0);
+data.setCell(12, 0, 12)
+data.setCell(12, 1, 'step5_verifyCleanupTookEffect')
+data.setCell(12, 2, 'com.automation.api.tests.chain.OrderChainTest')
+data.setCell(12, 3, 0);
+data.setCell(13, 0, 13)
+data.setCell(13, 1, 'step2_createOrder')
+data.setCell(13, 2, 'com.automation.api.tests.chain.OrderChainTest')
+data.setCell(13, 3, 0);
+window.suiteTableData['API_CRUD_Suite']= { tableData: data, tableDiv: 'times-div-API_CRUD_Suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 6 seconds</span>
+              <div id="times-div-API_CRUD_Suite">
+              </div> <!-- times-div-API_CRUD_Suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-API_CRUD_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for API CRUD Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-API_CRUD_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">2 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">com.automation.api.tests.order.ReadOrderTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">globalSetup</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">com.automation.api.tests.order.DeleteOrderTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">globalSetup</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-API_CRUD_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.automation.api.tests.chain.OrderChainTest</div> <!-- chronological-class-name -->
+              <div class="configuration-suite before">
+                <span class="method-name">globalSetup</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-suite before -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.automation.api.tests.order.CreateOrderTest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">createOrder_returnsCreatedOrderWithValidSchema</span>
+                <span class="method-start">684 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">cleanup</span>
+                <span class="method-start">3077 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.automation.api.tests.order.ReadOrderTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">seedOrder</span>
+                <span class="method-start">3082 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="configuration-class after">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">cleanup</span>
+                <span class="method-start">3747 ms</span>
+              </div> <!-- configuration-class after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.automation.api.tests.order.DeleteOrderTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">seedOrder</span>
+                <span class="method-start">4446 ms</span>
+              </div> <!-- configuration-class before -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.automation.api.tests.negative.NegativeCasesTest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">deleteOrder_withNonExistentId_returnsError</span>
+                <span class="method-start">5160 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">getOrders_withInvalidToken_isRejected</span>
+                <span class="method-start">5784 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">getOrders_withoutToken_isRejected</span>
+                <span class="method-start">6716 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">login_withWrongPassword_returns400</span>
+                <span class="method-start">7683 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">productSearch_withNoMatches_returnsEmptyResults</span>
+                <span class="method-start">8240 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.automation.api.tests.chain.OrderChainTest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">step1_searchProduct</span>
+                <span class="method-start">8888 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">step4_cleanupDeletesOrder</span>
+                <span class="method-start">9552 ms</span>
+              </div> <!-- test-method -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>

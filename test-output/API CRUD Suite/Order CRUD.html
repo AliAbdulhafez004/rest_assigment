@@ -1,0 +1,509 @@
+<html>
+<head>
+<title>TestNG:  Order CRUD</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Order CRUD</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>0/1/3</td>
+</tr><tr>
+<td>Started on:</td><td>Tue Jun 16 17:27:18 EEST 2026</td>
+</tr>
+<tr><td>Total time:</td><td>4 seconds (4433 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED CONFIGURATIONS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.automation.api.tests.order.DeleteOrderTest.seedOrder()'><b>seedOrder</b><br>Test class: com.automation.api.tests.order.DeleteOrderTest</td>
+<td><div><pre>java.lang.IllegalStateException: Login failed: 302 - &lt;!DOCTYPE HTML PUBLIC &quot;-//IETF//DTD HTML 2.0//EN&quot;&gt;
+&lt;html&gt;&lt;head&gt;
+&lt;title&gt;302 Found&lt;/title&gt;
+&lt;/head&gt;&lt;body&gt;
+&lt;h1&gt;Found&lt;/h1&gt;
+&lt;p&gt;The document has moved &lt;a href=&quot;https://rahulshettyacademy.com/client/#/auth/login&quot;&gt;here&lt;/a&gt;.&lt;/p&gt;
+&lt;hr&gt;
+&lt;address&gt;Apache/2.4.52 (Ubuntu) Server at rahulshettyacademy.com Port 443&lt;/address&gt;
+&lt;/body&gt;&lt;/html&gt;
+
+	at com.automation.api.auth.SessionTokenManager.login(SessionTokenManager.java:71)
+	at com.automation.api.auth.SessionTokenManager.getToken(SessionTokenManager.java:46)
+	at com.automation.api.client.ApiClient.authenticatedRequest(ApiClient.java:24)
+	at com.automation.api.base.BaseTest.authSpec(BaseTest.java:26)
+	at com.automation.api.base.BaseTest.searchFirstProductId(BaseTest.java:40)
+	at com.automation.api.tests.order.DeleteOrderTest.seedOrder(DeleteOrderTest.java:18)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 23 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace243596165", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace243596165'><pre>java.lang.IllegalStateException: Login failed: 302 - &lt;!DOCTYPE HTML PUBLIC &quot;-//IETF//DTD HTML 2.0//EN&quot;&gt;
+&lt;html&gt;&lt;head&gt;
+&lt;title&gt;302 Found&lt;/title&gt;
+&lt;/head&gt;&lt;body&gt;
+&lt;h1&gt;Found&lt;/h1&gt;
+&lt;p&gt;The document has moved &lt;a href=&quot;https://rahulshettyacademy.com/client/#/auth/login&quot;&gt;here&lt;/a&gt;.&lt;/p&gt;
+&lt;hr&gt;
+&lt;address&gt;Apache/2.4.52 (Ubuntu) Server at rahulshettyacademy.com Port 443&lt;/address&gt;
+&lt;/body&gt;&lt;/html&gt;
+
+	at com.automation.api.auth.SessionTokenManager.login(SessionTokenManager.java:71)
+	at com.automation.api.auth.SessionTokenManager.getToken(SessionTokenManager.java:46)
+	at com.automation.api.client.ApiClient.authenticatedRequest(ApiClient.java:24)
+	at com.automation.api.base.BaseTest.authSpec(BaseTest.java:26)
+	at com.automation.api.base.BaseTest.searchFirstProductId(BaseTest.java:40)
+	at com.automation.api.tests.order.DeleteOrderTest.seedOrder(DeleteOrderTest.java:18)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:69)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:393)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:326)
+	at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:180)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:122)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:819)
+	at org.testng.TestRunner.run(TestRunner.java:619)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+	at org.testng.TestNG.runSuites(TestNG.java:1134)
+	at org.testng.TestNG.run(TestNG.java:1101)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>0</td>
+<td>com.automation.api.tests.order.DeleteOrderTest@313ac989</td></tr>
+<tr>
+<td title='com.automation.api.tests.order.ReadOrderTest.cleanup()'><b>cleanup</b><br>Test class: com.automation.api.tests.order.ReadOrderTest</td>
+<td><div><pre>java.lang.IllegalStateException: Login failed: 302 - &lt;!DOCTYPE HTML PUBLIC &quot;-//IETF//DTD HTML 2.0//EN&quot;&gt;
+&lt;html&gt;&lt;head&gt;
+&lt;title&gt;302 Found&lt;/title&gt;
+&lt;/head&gt;&lt;body&gt;
+&lt;h1&gt;Found&lt;/h1&gt;
+&lt;p&gt;The document has moved &lt;a href=&quot;https://rahulshettyacademy.com/client/#/auth/login&quot;&gt;here&lt;/a&gt;.&lt;/p&gt;
+&lt;hr&gt;
+&lt;address&gt;Apache/2.4.52 (Ubuntu) Server at rahulshettyacademy.com Port 443&lt;/address&gt;
+&lt;/body&gt;&lt;/html&gt;
+
+	at com.automation.api.auth.SessionTokenManager.login(SessionTokenManager.java:71)
+	at com.automation.api.auth.SessionTokenManager.getToken(SessionTokenManager.java:46)
+	at com.automation.api.client.ApiClient.authenticatedRequest(ApiClient.java:24)
+	at com.automation.api.base.BaseTest.authSpec(BaseTest.java:26)
+	at com.automation.api.base.BaseTest.deleteOrder(BaseTest.java:90)
+	at com.automation.api.tests.order.ReadOrderTest.cleanup(ReadOrderTest.java:36)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 24 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1859956068", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1859956068'><pre>java.lang.IllegalStateException: Login failed: 302 - &lt;!DOCTYPE HTML PUBLIC &quot;-//IETF//DTD HTML 2.0//EN&quot;&gt;
+&lt;html&gt;&lt;head&gt;
+&lt;title&gt;302 Found&lt;/title&gt;
+&lt;/head&gt;&lt;body&gt;
+&lt;h1&gt;Found&lt;/h1&gt;
+&lt;p&gt;The document has moved &lt;a href=&quot;https://rahulshettyacademy.com/client/#/auth/login&quot;&gt;here&lt;/a&gt;.&lt;/p&gt;
+&lt;hr&gt;
+&lt;address&gt;Apache/2.4.52 (Ubuntu) Server at rahulshettyacademy.com Port 443&lt;/address&gt;
+&lt;/body&gt;&lt;/html&gt;
+
+	at com.automation.api.auth.SessionTokenManager.login(SessionTokenManager.java:71)
+	at com.automation.api.auth.SessionTokenManager.getToken(SessionTokenManager.java:46)
+	at com.automation.api.client.ApiClient.authenticatedRequest(ApiClient.java:24)
+	at com.automation.api.base.BaseTest.authSpec(BaseTest.java:26)
+	at com.automation.api.base.BaseTest.deleteOrder(BaseTest.java:90)
+	at com.automation.api.tests.order.ReadOrderTest.cleanup(ReadOrderTest.java:36)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:69)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:393)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:326)
+	at org.testng.internal.invokers.TestMethodWorker.invokeAfterClassConfigurations(TestMethodWorker.java:229)
+	at org.testng.internal.invokers.TestMethodWorker.invokeAfterClassMethods(TestMethodWorker.java:215)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:131)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:819)
+	at org.testng.TestRunner.run(TestRunner.java:619)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+	at org.testng.TestNG.runSuites(TestNG.java:1134)
+	at org.testng.TestNG.run(TestNG.java:1101)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>0</td>
+<td>com.automation.api.tests.order.ReadOrderTest@4c371370</td></tr>
+<tr>
+<td title='com.automation.api.tests.order.ReadOrderTest.seedOrder()'><b>seedOrder</b><br>Test class: com.automation.api.tests.order.ReadOrderTest</td>
+<td><div><pre>java.lang.IllegalStateException: Login failed: 302 - &lt;!DOCTYPE HTML PUBLIC &quot;-//IETF//DTD HTML 2.0//EN&quot;&gt;
+&lt;html&gt;&lt;head&gt;
+&lt;title&gt;302 Found&lt;/title&gt;
+&lt;/head&gt;&lt;body&gt;
+&lt;h1&gt;Found&lt;/h1&gt;
+&lt;p&gt;The document has moved &lt;a href=&quot;https://rahulshettyacademy.com/client/#/auth/login&quot;&gt;here&lt;/a&gt;.&lt;/p&gt;
+&lt;hr&gt;
+&lt;address&gt;Apache/2.4.52 (Ubuntu) Server at rahulshettyacademy.com Port 443&lt;/address&gt;
+&lt;/body&gt;&lt;/html&gt;
+
+	at com.automation.api.auth.SessionTokenManager.login(SessionTokenManager.java:71)
+	at com.automation.api.auth.SessionTokenManager.getToken(SessionTokenManager.java:46)
+	at com.automation.api.client.ApiClient.authenticatedRequest(ApiClient.java:24)
+	at com.automation.api.base.BaseTest.authSpec(BaseTest.java:26)
+	at com.automation.api.base.BaseTest.searchFirstProductId(BaseTest.java:40)
+	at com.automation.api.tests.order.ReadOrderTest.seedOrder(ReadOrderTest.java:18)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 23 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1706655559", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1706655559'><pre>java.lang.IllegalStateException: Login failed: 302 - &lt;!DOCTYPE HTML PUBLIC &quot;-//IETF//DTD HTML 2.0//EN&quot;&gt;
+&lt;html&gt;&lt;head&gt;
+&lt;title&gt;302 Found&lt;/title&gt;
+&lt;/head&gt;&lt;body&gt;
+&lt;h1&gt;Found&lt;/h1&gt;
+&lt;p&gt;The document has moved &lt;a href=&quot;https://rahulshettyacademy.com/client/#/auth/login&quot;&gt;here&lt;/a&gt;.&lt;/p&gt;
+&lt;hr&gt;
+&lt;address&gt;Apache/2.4.52 (Ubuntu) Server at rahulshettyacademy.com Port 443&lt;/address&gt;
+&lt;/body&gt;&lt;/html&gt;
+
+	at com.automation.api.auth.SessionTokenManager.login(SessionTokenManager.java:71)
+	at com.automation.api.auth.SessionTokenManager.getToken(SessionTokenManager.java:46)
+	at com.automation.api.client.ApiClient.authenticatedRequest(ApiClient.java:24)
+	at com.automation.api.base.BaseTest.authSpec(BaseTest.java:26)
+	at com.automation.api.base.BaseTest.searchFirstProductId(BaseTest.java:40)
+	at com.automation.api.tests.order.ReadOrderTest.seedOrder(ReadOrderTest.java:18)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:69)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:393)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:326)
+	at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:180)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:122)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:819)
+	at org.testng.TestRunner.run(TestRunner.java:619)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+	at org.testng.TestNG.runSuites(TestNG.java:1134)
+	at org.testng.TestNG.run(TestNG.java:1101)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>0</td>
+<td>com.automation.api.tests.order.ReadOrderTest@4c371370</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.automation.api.tests.order.CreateOrderTest.createOrder_returnsCreatedOrderWithValidSchema()'><b>createOrder_returnsCreatedOrderWithValidSchema</b><br>Test class: com.automation.api.tests.order.CreateOrderTest<br>Test method: Search a product, add it to cart, create an order: 201 + schema-valid body + a returned order ID</td>
+<td><div><pre>java.lang.IllegalStateException: Login failed: 302 - &lt;!DOCTYPE HTML PUBLIC &quot;-//IETF//DTD HTML 2.0//EN&quot;&gt;
+&lt;html&gt;&lt;head&gt;
+&lt;title&gt;302 Found&lt;/title&gt;
+&lt;/head&gt;&lt;body&gt;
+&lt;h1&gt;Found&lt;/h1&gt;
+&lt;p&gt;The document has moved &lt;a href=&quot;https://rahulshettyacademy.com/client/#/auth/login&quot;&gt;here&lt;/a&gt;.&lt;/p&gt;
+&lt;hr&gt;
+&lt;address&gt;Apache/2.4.52 (Ubuntu) Server at rahulshettyacademy.com Port 443&lt;/address&gt;
+&lt;/body&gt;&lt;/html&gt;
+
+	at com.automation.api.auth.SessionTokenManager.login(SessionTokenManager.java:71)
+	at com.automation.api.auth.SessionTokenManager.getToken(SessionTokenManager.java:46)
+	at com.automation.api.client.ApiClient.authenticatedRequest(ApiClient.java:24)
+	at com.automation.api.base.BaseTest.authSpec(BaseTest.java:26)
+	at com.automation.api.base.BaseTest.searchFirstProductId(BaseTest.java:40)
+	at com.automation.api.tests.order.CreateOrderTest.createOrder_returnsCreatedOrderWithValidSchema(CreateOrderTest.java:20)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 25 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1127434428", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1127434428'><pre>java.lang.IllegalStateException: Login failed: 302 - &lt;!DOCTYPE HTML PUBLIC &quot;-//IETF//DTD HTML 2.0//EN&quot;&gt;
+&lt;html&gt;&lt;head&gt;
+&lt;title&gt;302 Found&lt;/title&gt;
+&lt;/head&gt;&lt;body&gt;
+&lt;h1&gt;Found&lt;/h1&gt;
+&lt;p&gt;The document has moved &lt;a href=&quot;https://rahulshettyacademy.com/client/#/auth/login&quot;&gt;here&lt;/a&gt;.&lt;/p&gt;
+&lt;hr&gt;
+&lt;address&gt;Apache/2.4.52 (Ubuntu) Server at rahulshettyacademy.com Port 443&lt;/address&gt;
+&lt;/body&gt;&lt;/html&gt;
+
+	at com.automation.api.auth.SessionTokenManager.login(SessionTokenManager.java:71)
+	at com.automation.api.auth.SessionTokenManager.getToken(SessionTokenManager.java:46)
+	at com.automation.api.client.ApiClient.authenticatedRequest(ApiClient.java:24)
+	at com.automation.api.base.BaseTest.authSpec(BaseTest.java:26)
+	at com.automation.api.base.BaseTest.searchFirstProductId(BaseTest.java:40)
+	at com.automation.api.tests.order.CreateOrderTest.createOrder_returnsCreatedOrderWithValidSchema(CreateOrderTest.java:20)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:819)
+	at org.testng.TestRunner.run(TestRunner.java:619)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+	at org.testng.TestNG.runSuites(TestNG.java:1134)
+	at org.testng.TestNG.run(TestNG.java:1101)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>2</td>
+<td>com.automation.api.tests.order.CreateOrderTest@38d8f54a</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-skipped'>
+<tr><td colspan='4' align='center'><b>SKIPPED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.automation.api.tests.order.DeleteOrderTest.deleteOrder_succeeds()'><b>deleteOrder_succeeds</b><br>Test class: com.automation.api.tests.order.DeleteOrderTest<br>Test method: DELETE /order/delete-order removes the order</td>
+<td><div><pre>java.lang.IllegalStateException: Login failed: 302 - &lt;!DOCTYPE HTML PUBLIC &quot;-//IETF//DTD HTML 2.0//EN&quot;&gt;
+&lt;html&gt;&lt;head&gt;
+&lt;title&gt;302 Found&lt;/title&gt;
+&lt;/head&gt;&lt;body&gt;
+&lt;h1&gt;Found&lt;/h1&gt;
+&lt;p&gt;The document has moved &lt;a href=&quot;https://rahulshettyacademy.com/client/#/auth/login&quot;&gt;here&lt;/a&gt;.&lt;/p&gt;
+&lt;hr&gt;
+&lt;address&gt;Apache/2.4.52 (Ubuntu) Server at rahulshettyacademy.com Port 443&lt;/address&gt;
+&lt;/body&gt;&lt;/html&gt;
+
+	at com.automation.api.auth.SessionTokenManager.login(SessionTokenManager.java:71)
+	at com.automation.api.auth.SessionTokenManager.getToken(SessionTokenManager.java:46)
+	at com.automation.api.client.ApiClient.authenticatedRequest(ApiClient.java:24)
+	at com.automation.api.base.BaseTest.authSpec(BaseTest.java:26)
+	at com.automation.api.base.BaseTest.searchFirstProductId(BaseTest.java:40)
+	at com.automation.api.tests.order.DeleteOrderTest.seedOrder(DeleteOrderTest.java:18)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 23 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace292890110", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace292890110'><pre>java.lang.IllegalStateException: Login failed: 302 - &lt;!DOCTYPE HTML PUBLIC &quot;-//IETF//DTD HTML 2.0//EN&quot;&gt;
+&lt;html&gt;&lt;head&gt;
+&lt;title&gt;302 Found&lt;/title&gt;
+&lt;/head&gt;&lt;body&gt;
+&lt;h1&gt;Found&lt;/h1&gt;
+&lt;p&gt;The document has moved &lt;a href=&quot;https://rahulshettyacademy.com/client/#/auth/login&quot;&gt;here&lt;/a&gt;.&lt;/p&gt;
+&lt;hr&gt;
+&lt;address&gt;Apache/2.4.52 (Ubuntu) Server at rahulshettyacademy.com Port 443&lt;/address&gt;
+&lt;/body&gt;&lt;/html&gt;
+
+	at com.automation.api.auth.SessionTokenManager.login(SessionTokenManager.java:71)
+	at com.automation.api.auth.SessionTokenManager.getToken(SessionTokenManager.java:46)
+	at com.automation.api.client.ApiClient.authenticatedRequest(ApiClient.java:24)
+	at com.automation.api.base.BaseTest.authSpec(BaseTest.java:26)
+	at com.automation.api.base.BaseTest.searchFirstProductId(BaseTest.java:40)
+	at com.automation.api.tests.order.DeleteOrderTest.seedOrder(DeleteOrderTest.java:18)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:69)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:393)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:326)
+	at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:180)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:122)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:819)
+	at org.testng.TestRunner.run(TestRunner.java:619)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+	at org.testng.TestNG.runSuites(TestNG.java:1134)
+	at org.testng.TestNG.run(TestNG.java:1101)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>0</td>
+<td>com.automation.api.tests.order.DeleteOrderTest@313ac989</td></tr>
+<tr>
+<td title='com.automation.api.tests.order.ReadOrderTest.getOrders_includesSeededOrderWithValidSchema()'><b>getOrders_includesSeededOrderWithValidSchema</b><br>Test class: com.automation.api.tests.order.ReadOrderTest<br>Test method: GET /order/get-orders-detail returns 200, and the seeded order is present with a schema-valid shape</td>
+<td><div><pre>java.lang.IllegalStateException: Login failed: 302 - &lt;!DOCTYPE HTML PUBLIC &quot;-//IETF//DTD HTML 2.0//EN&quot;&gt;
+&lt;html&gt;&lt;head&gt;
+&lt;title&gt;302 Found&lt;/title&gt;
+&lt;/head&gt;&lt;body&gt;
+&lt;h1&gt;Found&lt;/h1&gt;
+&lt;p&gt;The document has moved &lt;a href=&quot;https://rahulshettyacademy.com/client/#/auth/login&quot;&gt;here&lt;/a&gt;.&lt;/p&gt;
+&lt;hr&gt;
+&lt;address&gt;Apache/2.4.52 (Ubuntu) Server at rahulshettyacademy.com Port 443&lt;/address&gt;
+&lt;/body&gt;&lt;/html&gt;
+
+	at com.automation.api.auth.SessionTokenManager.login(SessionTokenManager.java:71)
+	at com.automation.api.auth.SessionTokenManager.getToken(SessionTokenManager.java:46)
+	at com.automation.api.client.ApiClient.authenticatedRequest(ApiClient.java:24)
+	at com.automation.api.base.BaseTest.authSpec(BaseTest.java:26)
+	at com.automation.api.base.BaseTest.searchFirstProductId(BaseTest.java:40)
+	at com.automation.api.tests.order.ReadOrderTest.seedOrder(ReadOrderTest.java:18)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 23 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace135003590", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace135003590'><pre>java.lang.IllegalStateException: Login failed: 302 - &lt;!DOCTYPE HTML PUBLIC &quot;-//IETF//DTD HTML 2.0//EN&quot;&gt;
+&lt;html&gt;&lt;head&gt;
+&lt;title&gt;302 Found&lt;/title&gt;
+&lt;/head&gt;&lt;body&gt;
+&lt;h1&gt;Found&lt;/h1&gt;
+&lt;p&gt;The document has moved &lt;a href=&quot;https://rahulshettyacademy.com/client/#/auth/login&quot;&gt;here&lt;/a&gt;.&lt;/p&gt;
+&lt;hr&gt;
+&lt;address&gt;Apache/2.4.52 (Ubuntu) Server at rahulshettyacademy.com Port 443&lt;/address&gt;
+&lt;/body&gt;&lt;/html&gt;
+
+	at com.automation.api.auth.SessionTokenManager.login(SessionTokenManager.java:71)
+	at com.automation.api.auth.SessionTokenManager.getToken(SessionTokenManager.java:46)
+	at com.automation.api.client.ApiClient.authenticatedRequest(ApiClient.java:24)
+	at com.automation.api.base.BaseTest.authSpec(BaseTest.java:26)
+	at com.automation.api.base.BaseTest.searchFirstProductId(BaseTest.java:40)
+	at com.automation.api.tests.order.ReadOrderTest.seedOrder(ReadOrderTest.java:18)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:69)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:393)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:326)
+	at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:180)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:122)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:819)
+	at org.testng.TestRunner.run(TestRunner.java:619)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+	at org.testng.TestNG.runSuites(TestNG.java:1134)
+	at org.testng.TestNG.run(TestNG.java:1101)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>0</td>
+<td>com.automation.api.tests.order.ReadOrderTest@4c371370</td></tr>
+<tr>
+<td title='com.automation.api.tests.order.DeleteOrderTest.getOrders_noLongerIncludesDeletedOrder()'><b>getOrders_noLongerIncludesDeletedOrder</b><br>Test class: com.automation.api.tests.order.DeleteOrderTest<br>Test method: After deletion, the order ID no longer appears in get-orders-detail</td>
+<td><div><pre>java.lang.Throwable: Method com.automation.api.tests.order.DeleteOrderTest.getOrders_noLongerIncludesDeletedOrder() on instance com.automation.api.tests.order.DeleteOrderTest@313ac989 depends on not successfully finished methods 
+[com.automation.api.tests.order.DeleteOrderTest.deleteOrder_succeeds() on instance com.automation.api.tests.order.DeleteOrderTest@313ac989]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 18 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1441014857", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1441014857'><pre>java.lang.Throwable: Method com.automation.api.tests.order.DeleteOrderTest.getOrders_noLongerIncludesDeletedOrder() on instance com.automation.api.tests.order.DeleteOrderTest@313ac989 depends on not successfully finished methods 
+[com.automation.api.tests.order.DeleteOrderTest.deleteOrder_succeeds() on instance com.automation.api.tests.order.DeleteOrderTest@313ac989]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:157)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:819)
+	at org.testng.TestRunner.run(TestRunner.java:619)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+	at org.testng.TestNG.runSuites(TestNG.java:1134)
+	at org.testng.TestNG.run(TestNG.java:1101)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>0</td>
+<td>com.automation.api.tests.order.DeleteOrderTest@313ac989</td></tr>
+</table><p>
+</body>
+</html>

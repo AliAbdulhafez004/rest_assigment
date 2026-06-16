@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [SwagLabs-AutomationSuite]">
+  <listeners>
+    <listener class-name="TestComponents.Listeners"/>
+  </listeners>
+  <test thread-count="5" name="SwagLabs-PurchaseFlow(failed)">
+    <groups>
+      <run>
+        <include name="Purchase"/>
+      </run>
+    </groups>
+    <classes>
+      <class name="tests.PurchaseFlowTest">
+        <methods>
+          <include name="successfulPurchaseFlow"/>
+          <include name="launchApplication"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- tests.PurchaseFlowTest -->
+    </classes>
+  </test> <!-- SwagLabs-PurchaseFlow(failed) -->
+</suite> <!-- Failed suite [SwagLabs-AutomationSuite] -->

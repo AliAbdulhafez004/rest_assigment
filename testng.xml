@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="API CRUD Suite" parallel="false" verbose="1">
+
+    <listeners>
+        <listener class-name="com.automation.api.listeners.TestExecutionListener"/>
+    </listeners>
+
+    <test name="Order CRUD">
+        <classes>
+            <class name="com.automation.api.tests.order.CreateOrderTest"/>
+            <class name="com.automation.api.tests.order.ReadOrderTest"/>
+            <class name="com.automation.api.tests.order.DeleteOrderTest"/>
+        </classes>
+    </test>
+
+    <test name="Negative Cases">
+        <classes>
+            <class name="com.automation.api.tests.negative.NegativeCasesTest"/>
+        </classes>
+    </test>
+
+    <test name="Order Chain">
+        <classes>
+            <class name="com.automation.api.tests.chain.OrderChainTest"/>
+        </classes>
+    </test>
+
+</suite>
