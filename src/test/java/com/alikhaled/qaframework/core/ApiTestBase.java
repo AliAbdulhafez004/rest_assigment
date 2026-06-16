@@ -2,6 +2,13 @@ package com.alikhaled.qaframework.core;
 
 import io.restassured.RestAssured;
 import org.testng.annotations.BeforeClass;
+/* 1- ApiTestBase يجهز base URI
+2- FrameworkConfig يقرأ config
+3- PlacePayloadFactory يبني payload
+4- PlaceApiGateway يرسل request
+5- RequestBuilderFactory يبني request
+6- RestAssured يبعته
+7- Test class تعمل assertions*/
 
 /**
  * ApiTestBase
