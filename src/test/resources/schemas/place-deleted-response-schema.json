@@ -1,0 +1,9 @@
+{
+  "$comment": "Validates the response from DELETE /maps/api/place/delete/json - just a status confirmation.",
+  "type": "object",
+  "required": ["status"],
+  "properties": {
+    "status": { "type": "string" }
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,5 @@
+{
+  "$comment": "Deliberately permissive - used by negative/boundary tests where we only need to confirm the response is a JSON object, since this mock API doesn't have a strict, documented error-body contract.",
+  "type": "object",
+  "additionalProperties": true
+}

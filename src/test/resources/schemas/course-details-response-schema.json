@@ -1,0 +1,14 @@
+{
+  "$comment": "Validates the response from GET /oauthapi/getCourseDetails when called with a valid OAuth2 access_token.",
+  "type": "object",
+  "required": ["instructor", "url", "services", "expertise", "courses", "linkedIn"],
+  "properties": {
+    "instructor": { "type": "string" },
+    "url": { "type": "string" },
+    "services": { "type": "string" },
+    "expertise": { "type": "string" },
+    "courses": { "type": "object" },
+    "linkedIn": { "type": "string" }
+  },
+  "additionalProperties": true
+}

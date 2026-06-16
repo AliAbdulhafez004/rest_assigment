@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Places and OAuth2 API Regression Suite]">
+  <test thread-count="5" name="OAuth2 Secured Endpoint Scenarios(failed)">
+    <classes>
+      <class name="com.alikhaled.qaframework.suites.SecuredCourseEndpointTest">
+        <methods>
+          <include name="configureBaseUriBeforeAnyTestRuns"/>
+          <include name="accessTokenShouldBeRetrievedCentrally"/>
+          <include name="getCourseDetailsUsingCentralTokenTest"/>
+        </methods>
+      </class> <!-- com.alikhaled.qaframework.suites.SecuredCourseEndpointTest -->
+    </classes>
+  </test> <!-- OAuth2 Secured Endpoint Scenarios(failed) -->
+</suite> <!-- Failed suite [Places and OAuth2 API Regression Suite] -->

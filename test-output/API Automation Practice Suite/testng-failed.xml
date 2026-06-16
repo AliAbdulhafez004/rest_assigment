@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [API Automation Practice Suite]">
+  <test thread-count="5" name="OAuth Tests(failed)">
+    <classes>
+      <class name="tests.OAuthApiTest">
+        <methods>
+          <include name="accessTokenShouldBeRetrievedCentrally"/>
+          <include name="getCourseDetailsUsingCentralTokenTest"/>
+          <include name="setupApi"/>
+        </methods>
+      </class> <!-- tests.OAuthApiTest -->
+    </classes>
+  </test> <!-- OAuth Tests(failed) -->
+</suite> <!-- Failed suite [API Automation Practice Suite] -->

@@ -1,439 +1,142 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="14" passed="0" failed="8" skipped="6">
+<testng-results ignored="0" total="13" passed="11" failed="0" skipped="2">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-06-16T17:27:18 EEST" name="API CRUD Suite" finished-at="2026-06-16T17:27:27 EEST" duration-ms="8922">
+  <suite started-at="2026-06-17T00:06:31 EEST" name="Places and OAuth2 API Regression Suite" finished-at="2026-06-17T00:06:52 EEST" duration-ms="21064">
     <groups>
-      <group name="crud">
-        <method signature="DeleteOrderTest.deleteOrder_succeeds()[pri:1, instance:com.automation.api.tests.order.DeleteOrderTest@313ac989]" name="deleteOrder_succeeds" class="com.automation.api.tests.order.DeleteOrderTest"/>
-        <method signature="DeleteOrderTest.getOrders_noLongerIncludesDeletedOrder()[pri:2, instance:com.automation.api.tests.order.DeleteOrderTest@313ac989]" name="getOrders_noLongerIncludesDeletedOrder" class="com.automation.api.tests.order.DeleteOrderTest"/>
-        <method signature="CreateOrderTest.createOrder_returnsCreatedOrderWithValidSchema()[pri:0, instance:com.automation.api.tests.order.CreateOrderTest@38d8f54a]" name="createOrder_returnsCreatedOrderWithValidSchema" class="com.automation.api.tests.order.CreateOrderTest"/>
-        <method signature="ReadOrderTest.getOrders_includesSeededOrderWithValidSchema()[pri:0, instance:com.automation.api.tests.order.ReadOrderTest@4c371370]" name="getOrders_includesSeededOrderWithValidSchema" class="com.automation.api.tests.order.ReadOrderTest"/>
-      </group> <!-- crud -->
-      <group name="chain">
-        <method signature="OrderChainTest.step1_searchProduct()[pri:1, instance:com.automation.api.tests.chain.OrderChainTest@3fc2959f]" name="step1_searchProduct" class="com.automation.api.tests.chain.OrderChainTest"/>
-        <method signature="OrderChainTest.step2_createOrder()[pri:2, instance:com.automation.api.tests.chain.OrderChainTest@3fc2959f]" name="step2_createOrder" class="com.automation.api.tests.chain.OrderChainTest"/>
-        <method signature="OrderChainTest.step3_reuseIdToFetchOrder()[pri:3, instance:com.automation.api.tests.chain.OrderChainTest@3fc2959f]" name="step3_reuseIdToFetchOrder" class="com.automation.api.tests.chain.OrderChainTest"/>
-        <method signature="OrderChainTest.step4_cleanupDeletesOrder()[pri:4, instance:com.automation.api.tests.chain.OrderChainTest@3fc2959f]" name="step4_cleanupDeletesOrder" class="com.automation.api.tests.chain.OrderChainTest"/>
-        <method signature="OrderChainTest.step5_verifyCleanupTookEffect()[pri:5, instance:com.automation.api.tests.chain.OrderChainTest@3fc2959f]" name="step5_verifyCleanupTookEffect" class="com.automation.api.tests.chain.OrderChainTest"/>
-      </group> <!-- chain -->
-      <group name="negative">
-        <method signature="NegativeCasesTest.deleteOrder_withNonExistentId_returnsError()[pri:0, instance:com.automation.api.tests.negative.NegativeCasesTest@6150c3ec]" name="deleteOrder_withNonExistentId_returnsError" class="com.automation.api.tests.negative.NegativeCasesTest"/>
-        <method signature="NegativeCasesTest.getOrders_withInvalidToken_isRejected()[pri:0, instance:com.automation.api.tests.negative.NegativeCasesTest@6150c3ec]" name="getOrders_withInvalidToken_isRejected" class="com.automation.api.tests.negative.NegativeCasesTest"/>
-        <method signature="NegativeCasesTest.getOrders_withoutToken_isRejected()[pri:0, instance:com.automation.api.tests.negative.NegativeCasesTest@6150c3ec]" name="getOrders_withoutToken_isRejected" class="com.automation.api.tests.negative.NegativeCasesTest"/>
-        <method signature="NegativeCasesTest.login_withWrongPassword_returns400()[pri:0, instance:com.automation.api.tests.negative.NegativeCasesTest@6150c3ec]" name="login_withWrongPassword_returns400" class="com.automation.api.tests.negative.NegativeCasesTest"/>
-        <method signature="NegativeCasesTest.productSearch_withNoMatches_returnsEmptyResults()[pri:0, instance:com.automation.api.tests.negative.NegativeCasesTest@6150c3ec]" name="productSearch_withNoMatches_returnsEmptyResults" class="com.automation.api.tests.negative.NegativeCasesTest"/>
-      </group> <!-- negative -->
-      <group name="smoke">
-        <method signature="DeleteOrderTest.deleteOrder_succeeds()[pri:1, instance:com.automation.api.tests.order.DeleteOrderTest@313ac989]" name="deleteOrder_succeeds" class="com.automation.api.tests.order.DeleteOrderTest"/>
-        <method signature="CreateOrderTest.createOrder_returnsCreatedOrderWithValidSchema()[pri:0, instance:com.automation.api.tests.order.CreateOrderTest@38d8f54a]" name="createOrder_returnsCreatedOrderWithValidSchema" class="com.automation.api.tests.order.CreateOrderTest"/>
-        <method signature="ReadOrderTest.getOrders_includesSeededOrderWithValidSchema()[pri:0, instance:com.automation.api.tests.order.ReadOrderTest@4c371370]" name="getOrders_includesSeededOrderWithValidSchema" class="com.automation.api.tests.order.ReadOrderTest"/>
-      </group> <!-- smoke -->
     </groups>
-    <test started-at="2026-06-16T17:27:18 EEST" name="Order CRUD" finished-at="2026-06-16T17:27:23 EEST" duration-ms="4433">
-      <class name="com.automation.api.tests.order.ReadOrderTest">
-        <test-method is-config="true" signature="seedOrder()[pri:0, instance:com.automation.api.tests.order.ReadOrderTest@4c371370]" started-at="2026-06-16T17:27:21 EEST" name="seedOrder" finished-at="2026-06-16T17:27:21 EEST" duration-ms="652" status="FAIL">
-          <exception class="java.lang.IllegalStateException">
-            <message>
-              <![CDATA[Login failed: 302 - <!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
-<html><head>
-<title>302 Found</title>
-</head><body>
-<h1>Found</h1>
-<p>The document has moved <a href="https://rahulshettyacademy.com/client/#/auth/login">here</a>.</p>
-<hr>
-<address>Apache/2.4.52 (Ubuntu) Server at rahulshettyacademy.com Port 443</address>
-</body></html>
-]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[java.lang.IllegalStateException: Login failed: 302 - <!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
-<html><head>
-<title>302 Found</title>
-</head><body>
-<h1>Found</h1>
-<p>The document has moved <a href="https://rahulshettyacademy.com/client/#/auth/login">here</a>.</p>
-<hr>
-<address>Apache/2.4.52 (Ubuntu) Server at rahulshettyacademy.com Port 443</address>
-</body></html>
-
-at com.automation.api.auth.SessionTokenManager.login(SessionTokenManager.java:71)
-at com.automation.api.auth.SessionTokenManager.getToken(SessionTokenManager.java:46)
-at com.automation.api.client.ApiClient.authenticatedRequest(ApiClient.java:24)
-at com.automation.api.base.BaseTest.authSpec(BaseTest.java:26)
-at com.automation.api.base.BaseTest.searchFirstProductId(BaseTest.java:40)
-at com.automation.api.tests.order.ReadOrderTest.seedOrder(ReadOrderTest.java:18)
-at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:69)
-at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:393)
-at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:326)
-at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:180)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:122)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-at org.testng.TestRunner.privateRun(TestRunner.java:819)
-at org.testng.TestRunner.run(TestRunner.java:619)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
-at org.testng.SuiteRunner.run(SuiteRunner.java:336)
-at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
-at org.testng.TestNG.runSuites(TestNG.java:1134)
-at org.testng.TestNG.run(TestNG.java:1101)
-at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-]]>
-            </full-stacktrace>
-          </exception> <!-- java.lang.IllegalStateException -->
+    <test started-at="2026-06-17T00:06:31 EEST" name="Place CRUD Lifecycle and Chaining" finished-at="2026-06-17T00:06:47 EEST" duration-ms="16120">
+      <class name="com.alikhaled.qaframework.suites.PlaceLifecycleTest">
+        <test-method is-config="true" signature="configureBaseUriBeforeAnyTestRuns()[pri:0, instance:com.alikhaled.qaframework.suites.PlaceLifecycleTest@4d5d943d]" started-at="2026-06-17T00:06:31 EEST" name="configureBaseUriBeforeAnyTestRuns" finished-at="2026-06-17T00:06:31 EEST" duration-ms="487" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- seedOrder -->
-        <test-method signature="getOrders_includesSeededOrderWithValidSchema()[pri:0, instance:com.automation.api.tests.order.ReadOrderTest@4c371370]" started-at="2026-06-16T17:27:21 EEST" name="getOrders_includesSeededOrderWithValidSchema" description="GET /order/get-orders-detail returns 200, and the seeded order is present with a schema-valid shape" finished-at="2026-06-16T17:27:21 EEST" duration-ms="1" status="SKIP">
-          <exception class="java.lang.IllegalStateException">
-            <message>
-              <![CDATA[Login failed: 302 - <!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
-<html><head>
-<title>302 Found</title>
-</head><body>
-<h1>Found</h1>
-<p>The document has moved <a href="https://rahulshettyacademy.com/client/#/auth/login">here</a>.</p>
-<hr>
-<address>Apache/2.4.52 (Ubuntu) Server at rahulshettyacademy.com Port 443</address>
-</body></html>
-]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[java.lang.IllegalStateException: Login failed: 302 - <!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
-<html><head>
-<title>302 Found</title>
-</head><body>
-<h1>Found</h1>
-<p>The document has moved <a href="https://rahulshettyacademy.com/client/#/auth/login">here</a>.</p>
-<hr>
-<address>Apache/2.4.52 (Ubuntu) Server at rahulshettyacademy.com Port 443</address>
-</body></html>
-
-at com.automation.api.auth.SessionTokenManager.login(SessionTokenManager.java:71)
-at com.automation.api.auth.SessionTokenManager.getToken(SessionTokenManager.java:46)
-at com.automation.api.client.ApiClient.authenticatedRequest(ApiClient.java:24)
-at com.automation.api.base.BaseTest.authSpec(BaseTest.java:26)
-at com.automation.api.base.BaseTest.searchFirstProductId(BaseTest.java:40)
-at com.automation.api.tests.order.ReadOrderTest.seedOrder(ReadOrderTest.java:18)
-at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:69)
-at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:393)
-at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:326)
-at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:180)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:122)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-at org.testng.TestRunner.privateRun(TestRunner.java:819)
-at org.testng.TestRunner.run(TestRunner.java:619)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
-at org.testng.SuiteRunner.run(SuiteRunner.java:336)
-at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
-at org.testng.TestNG.runSuites(TestNG.java:1134)
-at org.testng.TestNG.run(TestNG.java:1101)
-at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-]]>
-            </full-stacktrace>
-          </exception> <!-- java.lang.IllegalStateException -->
+        </test-method> <!-- configureBaseUriBeforeAnyTestRuns -->
+        <test-method signature="createPlaceTest()[pri:1, instance:com.alikhaled.qaframework.suites.PlaceLifecycleTest@4d5d943d]" started-at="2026-06-17T00:06:31 EEST" name="createPlaceTest" finished-at="2026-06-17T00:06:36 EEST" duration-ms="4433" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- getOrders_includesSeededOrderWithValidSchema -->
-        <test-method is-config="true" signature="cleanup()[pri:0, instance:com.automation.api.tests.order.ReadOrderTest@4c371370]" started-at="2026-06-16T17:27:21 EEST" name="cleanup" finished-at="2026-06-16T17:27:22 EEST" duration-ms="697" status="FAIL">
-          <exception class="java.lang.IllegalStateException">
-            <message>
-              <![CDATA[Login failed: 302 - <!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
-<html><head>
-<title>302 Found</title>
-</head><body>
-<h1>Found</h1>
-<p>The document has moved <a href="https://rahulshettyacademy.com/client/#/auth/login">here</a>.</p>
-<hr>
-<address>Apache/2.4.52 (Ubuntu) Server at rahulshettyacademy.com Port 443</address>
-</body></html>
-]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[java.lang.IllegalStateException: Login failed: 302 - <!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
-<html><head>
-<title>302 Found</title>
-</head><body>
-<h1>Found</h1>
-<p>The document has moved <a href="https://rahulshettyacademy.com/client/#/auth/login">here</a>.</p>
-<hr>
-<address>Apache/2.4.52 (Ubuntu) Server at rahulshettyacademy.com Port 443</address>
-</body></html>
-
-at com.automation.api.auth.SessionTokenManager.login(SessionTokenManager.java:71)
-at com.automation.api.auth.SessionTokenManager.getToken(SessionTokenManager.java:46)
-at com.automation.api.client.ApiClient.authenticatedRequest(ApiClient.java:24)
-at com.automation.api.base.BaseTest.authSpec(BaseTest.java:26)
-at com.automation.api.base.BaseTest.deleteOrder(BaseTest.java:90)
-at com.automation.api.tests.order.ReadOrderTest.cleanup(ReadOrderTest.java:36)
-at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:69)
-at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:393)
-at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:326)
-at org.testng.internal.invokers.TestMethodWorker.invokeAfterClassConfigurations(TestMethodWorker.java:229)
-at org.testng.internal.invokers.TestMethodWorker.invokeAfterClassMethods(TestMethodWorker.java:215)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:131)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-at org.testng.TestRunner.privateRun(TestRunner.java:819)
-at org.testng.TestRunner.run(TestRunner.java:619)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
-at org.testng.SuiteRunner.run(SuiteRunner.java:336)
-at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
-at org.testng.TestNG.runSuites(TestNG.java:1134)
-at org.testng.TestNG.run(TestNG.java:1101)
-at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-]]>
-            </full-stacktrace>
-          </exception> <!-- java.lang.IllegalStateException -->
+        </test-method> <!-- createPlaceTest -->
+        <test-method signature="getCreatedPlaceTest()[pri:2, instance:com.alikhaled.qaframework.suites.PlaceLifecycleTest@4d5d943d]" started-at="2026-06-17T00:06:36 EEST" name="getCreatedPlaceTest" finished-at="2026-06-17T00:06:38 EEST" depends-on-methods="com.alikhaled.qaframework.suites.PlaceLifecycleTest.createPlaceTest" duration-ms="2304" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- cleanup -->
-      </class> <!-- com.automation.api.tests.order.ReadOrderTest -->
-      <class name="com.automation.api.tests.order.CreateOrderTest">
-        <test-method signature="createOrder_returnsCreatedOrderWithValidSchema()[pri:0, instance:com.automation.api.tests.order.CreateOrderTest@38d8f54a]" started-at="2026-06-16T17:27:18 EEST" name="createOrder_returnsCreatedOrderWithValidSchema" description="Search a product, add it to cart, create an order: 201 + schema-valid body + a returned order ID" finished-at="2026-06-16T17:27:21 EEST" duration-ms="2390" status="FAIL">
-          <exception class="java.lang.IllegalStateException">
+        </test-method> <!-- getCreatedPlaceTest -->
+        <test-method signature="updatePlaceTest()[pri:3, instance:com.alikhaled.qaframework.suites.PlaceLifecycleTest@4d5d943d]" started-at="2026-06-17T00:06:38 EEST" name="updatePlaceTest" finished-at="2026-06-17T00:06:41 EEST" depends-on-methods="com.alikhaled.qaframework.suites.PlaceLifecycleTest.createPlaceTest" duration-ms="3274" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updatePlaceTest -->
+        <test-method signature="verifyUpdatedPlaceTest()[pri:4, instance:com.alikhaled.qaframework.suites.PlaceLifecycleTest@4d5d943d]" started-at="2026-06-17T00:06:41 EEST" name="verifyUpdatedPlaceTest" finished-at="2026-06-17T00:06:44 EEST" depends-on-methods="com.alikhaled.qaframework.suites.PlaceLifecycleTest.updatePlaceTest" duration-ms="2290" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyUpdatedPlaceTest -->
+        <test-method signature="deletePlaceTest()[pri:5, instance:com.alikhaled.qaframework.suites.PlaceLifecycleTest@4d5d943d]" started-at="2026-06-17T00:06:44 EEST" name="deletePlaceTest" finished-at="2026-06-17T00:06:47 EEST" depends-on-methods="com.alikhaled.qaframework.suites.PlaceLifecycleTest.createPlaceTest" duration-ms="3263" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deletePlaceTest -->
+      </class> <!-- com.alikhaled.qaframework.suites.PlaceLifecycleTest -->
+    </test> <!-- Place CRUD Lifecycle and Chaining -->
+    <test started-at="2026-06-17T00:06:47 EEST" name="Place Negative and Boundary Scenarios" finished-at="2026-06-17T00:06:51 EEST" duration-ms="3920">
+      <class name="com.alikhaled.qaframework.suites.PlaceNegativeScenarioTest">
+        <test-method signature="addPlaceWithEmptyNameBoundaryTest()[pri:0, instance:com.alikhaled.qaframework.suites.PlaceNegativeScenarioTest@74e52ef6]" started-at="2026-06-17T00:06:47 EEST" name="addPlaceWithEmptyNameBoundaryTest" finished-at="2026-06-17T00:06:48 EEST" duration-ms="525" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addPlaceWithEmptyNameBoundaryTest -->
+        <test-method is-config="true" signature="configureBaseUriBeforeAnyTestRuns()[pri:0, instance:com.alikhaled.qaframework.suites.PlaceNegativeScenarioTest@74e52ef6]" started-at="2026-06-17T00:06:47 EEST" name="configureBaseUriBeforeAnyTestRuns" finished-at="2026-06-17T00:06:47 EEST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configureBaseUriBeforeAnyTestRuns -->
+        <test-method signature="addPlaceWithNegativeAccuracyBoundaryTest()[pri:0, instance:com.alikhaled.qaframework.suites.PlaceNegativeScenarioTest@74e52ef6]" started-at="2026-06-17T00:06:48 EEST" name="addPlaceWithNegativeAccuracyBoundaryTest" finished-at="2026-06-17T00:06:48 EEST" duration-ms="458" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addPlaceWithNegativeAccuracyBoundaryTest -->
+        <test-method signature="addPlaceWithoutApiKeyShouldFail()[pri:0, instance:com.alikhaled.qaframework.suites.PlaceNegativeScenarioTest@74e52ef6]" started-at="2026-06-17T00:06:48 EEST" name="addPlaceWithoutApiKeyShouldFail" finished-at="2026-06-17T00:06:49 EEST" duration-ms="536" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addPlaceWithoutApiKeyShouldFail -->
+        <test-method signature="getPlaceWithInvalidIdShouldReturnNotFound()[pri:0, instance:com.alikhaled.qaframework.suites.PlaceNegativeScenarioTest@74e52ef6]" started-at="2026-06-17T00:06:49 EEST" name="getPlaceWithInvalidIdShouldReturnNotFound" finished-at="2026-06-17T00:06:51 EEST" duration-ms="2387" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getPlaceWithInvalidIdShouldReturnNotFound -->
+      </class> <!-- com.alikhaled.qaframework.suites.PlaceNegativeScenarioTest -->
+    </test> <!-- Place Negative and Boundary Scenarios -->
+    <test started-at="2026-06-17T00:06:51 EEST" name="OAuth2 Secured Endpoint Scenarios" finished-at="2026-06-17T00:06:52 EEST" duration-ms="980">
+      <class name="com.alikhaled.qaframework.suites.SecuredCourseEndpointTest">
+        <test-method is-config="true" signature="configureBaseUriBeforeAnyTestRuns()[pri:0, instance:com.alikhaled.qaframework.suites.SecuredCourseEndpointTest@7c6908d7]" started-at="2026-06-17T00:06:51 EEST" name="configureBaseUriBeforeAnyTestRuns" finished-at="2026-06-17T00:06:51 EEST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configureBaseUriBeforeAnyTestRuns -->
+        <test-method signature="accessTokenShouldBeRetrievedCentrally()[pri:0, instance:com.alikhaled.qaframework.suites.SecuredCourseEndpointTest@7c6908d7]" started-at="2026-06-17T00:06:51 EEST" name="accessTokenShouldBeRetrievedCentrally" finished-at="2026-06-17T00:06:51 EEST" duration-ms="8" status="SKIP">
+          <exception class="org.testng.SkipException">
             <message>
-              <![CDATA[Login failed: 302 - <!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
-<html><head>
-<title>302 Found</title>
-</head><body>
-<h1>Found</h1>
-<p>The document has moved <a href="https://rahulshettyacademy.com/client/#/auth/login">here</a>.</p>
-<hr>
-<address>Apache/2.4.52 (Ubuntu) Server at rahulshettyacademy.com Port 443</address>
-</body></html>
-]]>
+              <![CDATA[OAuth2 credentials are not configured. Set oauth.client.id / oauth.client.secret in framework.properties, or pass -Doauth.client.id=... -Doauth.client.secret=... to run this test.]]>
             </message>
             <full-stacktrace>
-              <![CDATA[java.lang.IllegalStateException: Login failed: 302 - <!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
-<html><head>
-<title>302 Found</title>
-</head><body>
-<h1>Found</h1>
-<p>The document has moved <a href="https://rahulshettyacademy.com/client/#/auth/login">here</a>.</p>
-<hr>
-<address>Apache/2.4.52 (Ubuntu) Server at rahulshettyacademy.com Port 443</address>
-</body></html>
-
-at com.automation.api.auth.SessionTokenManager.login(SessionTokenManager.java:71)
-at com.automation.api.auth.SessionTokenManager.getToken(SessionTokenManager.java:46)
-at com.automation.api.client.ApiClient.authenticatedRequest(ApiClient.java:24)
-at com.automation.api.base.BaseTest.authSpec(BaseTest.java:26)
-at com.automation.api.base.BaseTest.searchFirstProductId(BaseTest.java:40)
-at com.automation.api.tests.order.CreateOrderTest.createOrder_returnsCreatedOrderWithValidSchema(CreateOrderTest.java:20)
+              <![CDATA[org.testng.SkipException: OAuth2 credentials are not configured. Set oauth.client.id / oauth.client.secret in framework.properties, or pass -Doauth.client.id=... -Doauth.client.secret=... to run this test.
+at com.alikhaled.qaframework.suites.SecuredCourseEndpointTest.skipIfCredentialsAreMissing(SecuredCourseEndpointTest.java:98)
+at com.alikhaled.qaframework.suites.SecuredCourseEndpointTest.accessTokenShouldBeRetrievedCentrally(SecuredCourseEndpointTest.java:42)
 at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
 at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
-at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
 at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-at org.testng.TestRunner.privateRun(TestRunner.java:819)
-at org.testng.TestRunner.run(TestRunner.java:619)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
-at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
 at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
 at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
-at org.testng.TestNG.runSuites(TestNG.java:1134)
-at org.testng.TestNG.run(TestNG.java:1101)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
 at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
 at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
 at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
 ]]>
             </full-stacktrace>
-          </exception> <!-- java.lang.IllegalStateException -->
+          </exception> <!-- org.testng.SkipException -->
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- createOrder_returnsCreatedOrderWithValidSchema -->
-        <test-method is-config="true" signature="cleanup()[pri:0, instance:com.automation.api.tests.order.CreateOrderTest@38d8f54a]" started-at="2026-06-16T17:27:21 EEST" name="cleanup" finished-at="2026-06-16T17:27:21 EEST" duration-ms="1" status="PASS">
+        </test-method> <!-- accessTokenShouldBeRetrievedCentrally -->
+        <test-method signature="getCourseDetailsWithInvalidTokenShouldBeRejected()[pri:0, instance:com.alikhaled.qaframework.suites.SecuredCourseEndpointTest@7c6908d7]" started-at="2026-06-17T00:06:51 EEST" name="getCourseDetailsWithInvalidTokenShouldBeRejected" finished-at="2026-06-17T00:06:51 EEST" duration-ms="507" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- cleanup -->
-      </class> <!-- com.automation.api.tests.order.CreateOrderTest -->
-      <class name="com.automation.api.tests.order.DeleteOrderTest">
-        <test-method is-config="true" signature="seedOrder()[pri:0, instance:com.automation.api.tests.order.DeleteOrderTest@313ac989]" started-at="2026-06-16T17:27:22 EEST" name="seedOrder" finished-at="2026-06-16T17:27:23 EEST" duration-ms="617" status="FAIL">
-          <exception class="java.lang.IllegalStateException">
-            <message>
-              <![CDATA[Login failed: 302 - <!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
-<html><head>
-<title>302 Found</title>
-</head><body>
-<h1>Found</h1>
-<p>The document has moved <a href="https://rahulshettyacademy.com/client/#/auth/login">here</a>.</p>
-<hr>
-<address>Apache/2.4.52 (Ubuntu) Server at rahulshettyacademy.com Port 443</address>
-</body></html>
-]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[java.lang.IllegalStateException: Login failed: 302 - <!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
-<html><head>
-<title>302 Found</title>
-</head><body>
-<h1>Found</h1>
-<p>The document has moved <a href="https://rahulshettyacademy.com/client/#/auth/login">here</a>.</p>
-<hr>
-<address>Apache/2.4.52 (Ubuntu) Server at rahulshettyacademy.com Port 443</address>
-</body></html>
-
-at com.automation.api.auth.SessionTokenManager.login(SessionTokenManager.java:71)
-at com.automation.api.auth.SessionTokenManager.getToken(SessionTokenManager.java:46)
-at com.automation.api.client.ApiClient.authenticatedRequest(ApiClient.java:24)
-at com.automation.api.base.BaseTest.authSpec(BaseTest.java:26)
-at com.automation.api.base.BaseTest.searchFirstProductId(BaseTest.java:40)
-at com.automation.api.tests.order.DeleteOrderTest.seedOrder(DeleteOrderTest.java:18)
-at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:69)
-at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:393)
-at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:326)
-at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:180)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:122)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-at org.testng.TestRunner.privateRun(TestRunner.java:819)
-at org.testng.TestRunner.run(TestRunner.java:619)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
-at org.testng.SuiteRunner.run(SuiteRunner.java:336)
-at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
-at org.testng.TestNG.runSuites(TestNG.java:1134)
-at org.testng.TestNG.run(TestNG.java:1101)
-at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-]]>
-            </full-stacktrace>
-          </exception> <!-- java.lang.IllegalStateException -->
+        </test-method> <!-- getCourseDetailsWithInvalidTokenShouldBeRejected -->
+        <test-method signature="getCourseDetailsWithoutTokenShouldBeRejected()[pri:0, instance:com.alikhaled.qaframework.suites.SecuredCourseEndpointTest@7c6908d7]" started-at="2026-06-17T00:06:51 EEST" name="getCourseDetailsWithoutTokenShouldBeRejected" finished-at="2026-06-17T00:06:52 EEST" duration-ms="444" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- seedOrder -->
-        <test-method signature="deleteOrder_succeeds()[pri:1, instance:com.automation.api.tests.order.DeleteOrderTest@313ac989]" started-at="2026-06-16T17:27:23 EEST" name="deleteOrder_succeeds" description="DELETE /order/delete-order removes the order" finished-at="2026-06-16T17:27:23 EEST" duration-ms="0" status="SKIP">
-          <exception class="java.lang.IllegalStateException">
-            <message>
-              <![CDATA[Login failed: 302 - <!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
-<html><head>
-<title>302 Found</title>
-</head><body>
-<h1>Found</h1>
-<p>The document has moved <a href="https://rahulshettyacademy.com/client/#/auth/login">here</a>.</p>
-<hr>
-<address>Apache/2.4.52 (Ubuntu) Server at rahulshettyacademy.com Port 443</address>
-</body></html>
-]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[java.lang.IllegalStateException: Login failed: 302 - <!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
-<html><head>
-<title>302 Found</title>
-</head><body>
-<h1>Found</h1>
-<p>The document has moved <a href="https://rahulshettyacademy.com/client/#/auth/login">here</a>.</p>
-<hr>
-<address>Apache/2.4.52 (Ubuntu) Server at rahulshettyacademy.com Port 443</address>
-</body></html>
-
-at com.automation.api.auth.SessionTokenManager.login(SessionTokenManager.java:71)
-at com.automation.api.auth.SessionTokenManager.getToken(SessionTokenManager.java:46)
-at com.automation.api.client.ApiClient.authenticatedRequest(ApiClient.java:24)
-at com.automation.api.base.BaseTest.authSpec(BaseTest.java:26)
-at com.automation.api.base.BaseTest.searchFirstProductId(BaseTest.java:40)
-at com.automation.api.tests.order.DeleteOrderTest.seedOrder(DeleteOrderTest.java:18)
-at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:69)
-at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:393)
-at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:326)
-at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:180)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:122)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-at org.testng.TestRunner.privateRun(TestRunner.java:819)
-at org.testng.TestRunner.run(TestRunner.java:619)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
-at org.testng.SuiteRunner.run(SuiteRunner.java:336)
-at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
-at org.testng.TestNG.runSuites(TestNG.java:1134)
-at org.testng.TestNG.run(TestNG.java:1101)
-at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-]]>
-            </full-stacktrace>
-          </exception> <!-- java.lang.IllegalStateException -->
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- deleteOrder_succeeds -->
-        <test-method signature="getOrders_noLongerIncludesDeletedOrder()[pri:2, instance:com.automation.api.tests.order.DeleteOrderTest@313ac989]" started-at="2026-06-16T17:27:23 EEST" name="getOrders_noLongerIncludesDeletedOrder" description="After deletion, the order ID no longer appears in get-orders-detail" finished-at="2026-06-16T17:27:23 EEST" depends-on-methods="com.automation.api.tests.order.DeleteOrderTest.deleteOrder_succeeds" duration-ms="0" status="SKIP">
+        </test-method> <!-- getCourseDetailsWithoutTokenShouldBeRejected -->
+        <test-method signature="getCourseDetailsUsingCentralTokenTest()[pri:0, instance:com.alikhaled.qaframework.suites.SecuredCourseEndpointTest@7c6908d7]" started-at="2026-06-17T00:06:52 EEST" name="getCourseDetailsUsingCentralTokenTest" finished-at="2026-06-17T00:06:52 EEST" depends-on-methods="com.alikhaled.qaframework.suites.SecuredCourseEndpointTest.accessTokenShouldBeRetrievedCentrally" duration-ms="0" status="SKIP">
           <exception class="java.lang.Throwable">
             <message>
-              <![CDATA[Method com.automation.api.tests.order.DeleteOrderTest.getOrders_noLongerIncludesDeletedOrder() on instance com.automation.api.tests.order.DeleteOrderTest@313ac989 depends on not successfully finished methods 
-[com.automation.api.tests.order.DeleteOrderTest.deleteOrder_succeeds() on instance com.automation.api.tests.order.DeleteOrderTest@313ac989]]]>
+              <![CDATA[Method com.alikhaled.qaframework.suites.SecuredCourseEndpointTest.getCourseDetailsUsingCentralTokenTest() on instance com.alikhaled.qaframework.suites.SecuredCourseEndpointTest@7c6908d7 depends on not successfully finished methods 
+[com.alikhaled.qaframework.suites.SecuredCourseEndpointTest.accessTokenShouldBeRetrievedCentrally() on instance com.alikhaled.qaframework.suites.SecuredCourseEndpointTest@7c6908d7]]]>
             </message>
             <full-stacktrace>
-              <![CDATA[java.lang.Throwable: Method com.automation.api.tests.order.DeleteOrderTest.getOrders_noLongerIncludesDeletedOrder() on instance com.automation.api.tests.order.DeleteOrderTest@313ac989 depends on not successfully finished methods 
-[com.automation.api.tests.order.DeleteOrderTest.deleteOrder_succeeds() on instance com.automation.api.tests.order.DeleteOrderTest@313ac989]
-at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:157)
-at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+              <![CDATA[java.lang.Throwable: Method com.alikhaled.qaframework.suites.SecuredCourseEndpointTest.getCourseDetailsUsingCentralTokenTest() on instance com.alikhaled.qaframework.suites.SecuredCourseEndpointTest@7c6908d7 depends on not successfully finished methods 
+[com.alikhaled.qaframework.suites.SecuredCourseEndpointTest.accessTokenShouldBeRetrievedCentrally() on instance com.alikhaled.qaframework.suites.SecuredCourseEndpointTest@7c6908d7]
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:159)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
 at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-at org.testng.TestRunner.privateRun(TestRunner.java:819)
-at org.testng.TestRunner.run(TestRunner.java:619)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
-at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
 at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
 at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
-at org.testng.TestNG.runSuites(TestNG.java:1134)
-at org.testng.TestNG.run(TestNG.java:1101)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
 at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
 at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
 at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
@@ -442,553 +145,8 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
           </exception> <!-- java.lang.Throwable -->
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- getOrders_noLongerIncludesDeletedOrder -->
-      </class> <!-- com.automation.api.tests.order.DeleteOrderTest -->
-    </test> <!-- Order CRUD -->
-    <test started-at="2026-06-16T17:27:23 EEST" name="Negative Cases" finished-at="2026-06-16T17:27:27 EEST" duration-ms="3693">
-      <class name="com.automation.api.tests.negative.NegativeCasesTest">
-        <test-method signature="deleteOrder_withNonExistentId_returnsError()[pri:0, instance:com.automation.api.tests.negative.NegativeCasesTest@6150c3ec]" started-at="2026-06-16T17:27:23 EEST" name="deleteOrder_withNonExistentId_returnsError" description="Deleting a non-existent order ID returns a 4xx error" finished-at="2026-06-16T17:27:24 EEST" duration-ms="621" status="FAIL">
-          <exception class="java.lang.IllegalStateException">
-            <message>
-              <![CDATA[Login failed: 302 - <!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
-<html><head>
-<title>302 Found</title>
-</head><body>
-<h1>Found</h1>
-<p>The document has moved <a href="https://rahulshettyacademy.com/client/#/auth/login">here</a>.</p>
-<hr>
-<address>Apache/2.4.52 (Ubuntu) Server at rahulshettyacademy.com Port 443</address>
-</body></html>
-]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[java.lang.IllegalStateException: Login failed: 302 - <!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
-<html><head>
-<title>302 Found</title>
-</head><body>
-<h1>Found</h1>
-<p>The document has moved <a href="https://rahulshettyacademy.com/client/#/auth/login">here</a>.</p>
-<hr>
-<address>Apache/2.4.52 (Ubuntu) Server at rahulshettyacademy.com Port 443</address>
-</body></html>
-
-at com.automation.api.auth.SessionTokenManager.login(SessionTokenManager.java:71)
-at com.automation.api.auth.SessionTokenManager.getToken(SessionTokenManager.java:46)
-at com.automation.api.client.ApiClient.authenticatedRequest(ApiClient.java:24)
-at com.automation.api.base.BaseTest.authSpec(BaseTest.java:26)
-at com.automation.api.tests.negative.NegativeCasesTest.deleteOrder_withNonExistentId_returnsError(NegativeCasesTest.java:66)
-at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
-at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
-at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-at org.testng.TestRunner.privateRun(TestRunner.java:819)
-at org.testng.TestRunner.run(TestRunner.java:619)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
-at org.testng.SuiteRunner.run(SuiteRunner.java:336)
-at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
-at org.testng.TestNG.runSuites(TestNG.java:1134)
-at org.testng.TestNG.run(TestNG.java:1101)
-at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-]]>
-            </full-stacktrace>
-          </exception> <!-- java.lang.IllegalStateException -->
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- deleteOrder_withNonExistentId_returnsError -->
-        <test-method signature="getOrders_withInvalidToken_isRejected()[pri:0, instance:com.automation.api.tests.negative.NegativeCasesTest@6150c3ec]" started-at="2026-06-16T17:27:24 EEST" name="getOrders_withInvalidToken_isRejected" description="A request with a malformed/invalid token is rejected" finished-at="2026-06-16T17:27:24 EEST" duration-ms="929" status="FAIL">
-          <exception class="java.lang.AssertionError">
-            <message>
-              <![CDATA[1 expectation failed.
-Expected status code <401> but was <200>.
-]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[java.lang.AssertionError: 1 expectation failed.
-Expected status code <401> but was <200>.
-
-at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
-at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
-at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
-at org.codehaus.groovy.reflection.CachedConstructor.invoke(CachedConstructor.java:73)
-at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:108)
-at org.codehaus.groovy.runtime.callsite.CallSiteArray.defaultCallConstructor(CallSiteArray.java:57)
-at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:263)
-at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
-at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:512)
-at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
-at org.codehaus.groovy.runtime.callsite.CallSiteArray.defaultCall(CallSiteArray.java:45)
-at org.codehaus.groovy.runtime.callsite.AbstractCallSite.call(AbstractCallSite.java:125)
-at org.codehaus.groovy.runtime.callsite.AbstractCallSite.call(AbstractCallSite.java:139)
-at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.groovy:696)
-at io.restassured.internal.ResponseSpecificationImpl.this$2$validateResponseIfRequired(ResponseSpecificationImpl.groovy)
-at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-at org.codehaus.groovy.runtime.callsite.PlainObjectMetaMethodSite.doInvoke(PlainObjectMetaMethodSite.java:43)
-at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite$PogoCachedMethodSiteNoUnwrapNoCoerce.invoke(PogoMetaMethodSite.java:198)
-at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite.callCurrent(PogoMetaMethodSite.java:62)
-at org.codehaus.groovy.runtime.callsite.CallSiteArray.defaultCallCurrent(CallSiteArray.java:49)
-at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:171)
-at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:185)
-at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:135)
-at io.restassured.specification.ResponseSpecification$statusCode$0.callCurrent(Unknown Source)
-at org.codehaus.groovy.runtime.callsite.CallSiteArray.defaultCallCurrent(CallSiteArray.java:49)
-at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:171)
-at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:185)
-at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:143)
-at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:89)
-at com.automation.api.tests.negative.NegativeCasesTest.getOrders_withInvalidToken_isRejected(NegativeCasesTest.java:46)
-at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
-at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
-at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-at org.testng.TestRunner.privateRun(TestRunner.java:819)
-at org.testng.TestRunner.run(TestRunner.java:619)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
-at org.testng.SuiteRunner.run(SuiteRunner.java:336)
-at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
-at org.testng.TestNG.runSuites(TestNG.java:1134)
-at org.testng.TestNG.run(TestNG.java:1101)
-at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-]]>
-            </full-stacktrace>
-          </exception> <!-- java.lang.AssertionError -->
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- getOrders_withInvalidToken_isRejected -->
-        <test-method signature="getOrders_withoutToken_isRejected()[pri:0, instance:com.automation.api.tests.negative.NegativeCasesTest@6150c3ec]" started-at="2026-06-16T17:27:24 EEST" name="getOrders_withoutToken_isRejected" description="A request with no Authorization header is rejected" finished-at="2026-06-16T17:27:25 EEST" duration-ms="963" status="FAIL">
-          <exception class="java.lang.AssertionError">
-            <message>
-              <![CDATA[1 expectation failed.
-Expected status code <401> but was <200>.
-]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[java.lang.AssertionError: 1 expectation failed.
-Expected status code <401> but was <200>.
-
-at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
-at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
-at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
-at org.codehaus.groovy.reflection.CachedConstructor.invoke(CachedConstructor.java:73)
-at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:108)
-at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
-at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:512)
-at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
-at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.groovy:696)
-at io.restassured.internal.ResponseSpecificationImpl.this$2$validateResponseIfRequired(ResponseSpecificationImpl.groovy)
-at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-at org.codehaus.groovy.runtime.callsite.PlainObjectMetaMethodSite.doInvoke(PlainObjectMetaMethodSite.java:43)
-at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite$PogoCachedMethodSiteNoUnwrapNoCoerce.invoke(PogoMetaMethodSite.java:198)
-at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite.callCurrent(PogoMetaMethodSite.java:62)
-at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:185)
-at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:135)
-at io.restassured.specification.ResponseSpecification$statusCode$0.callCurrent(Unknown Source)
-at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:143)
-at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:89)
-at com.automation.api.tests.negative.NegativeCasesTest.getOrders_withoutToken_isRejected(NegativeCasesTest.java:35)
-at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
-at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
-at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-at org.testng.TestRunner.privateRun(TestRunner.java:819)
-at org.testng.TestRunner.run(TestRunner.java:619)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
-at org.testng.SuiteRunner.run(SuiteRunner.java:336)
-at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
-at org.testng.TestNG.runSuites(TestNG.java:1134)
-at org.testng.TestNG.run(TestNG.java:1101)
-at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-]]>
-            </full-stacktrace>
-          </exception> <!-- java.lang.AssertionError -->
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- getOrders_withoutToken_isRejected -->
-        <test-method signature="login_withWrongPassword_returns400()[pri:0, instance:com.automation.api.tests.negative.NegativeCasesTest@6150c3ec]" started-at="2026-06-16T17:27:25 EEST" name="login_withWrongPassword_returns400" description="Login with the wrong password returns 400 with a schema-valid error body" finished-at="2026-06-16T17:27:26 EEST" duration-ms="553" status="FAIL">
-          <exception class="java.lang.AssertionError">
-            <message>
-              <![CDATA[1 expectation failed.
-Expected status code <400> but was <302>.
-]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[java.lang.AssertionError: 1 expectation failed.
-Expected status code <400> but was <302>.
-
-at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
-at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
-at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
-at org.codehaus.groovy.reflection.CachedConstructor.invoke(CachedConstructor.java:73)
-at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:108)
-at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
-at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:512)
-at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
-at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.groovy:696)
-at io.restassured.internal.ResponseSpecificationImpl.this$2$validateResponseIfRequired(ResponseSpecificationImpl.groovy)
-at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-at org.codehaus.groovy.runtime.callsite.PlainObjectMetaMethodSite.doInvoke(PlainObjectMetaMethodSite.java:43)
-at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite$PogoCachedMethodSiteNoUnwrapNoCoerce.invoke(PogoMetaMethodSite.java:198)
-at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite.callCurrent(PogoMetaMethodSite.java:62)
-at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:185)
-at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:135)
-at io.restassured.specification.ResponseSpecification$statusCode$0.callCurrent(Unknown Source)
-at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:143)
-at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:89)
-at com.automation.api.tests.negative.NegativeCasesTest.login_withWrongPassword_returns400(NegativeCasesTest.java:23)
-at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
-at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
-at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-at org.testng.TestRunner.privateRun(TestRunner.java:819)
-at org.testng.TestRunner.run(TestRunner.java:619)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
-at org.testng.SuiteRunner.run(SuiteRunner.java:336)
-at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
-at org.testng.TestNG.runSuites(TestNG.java:1134)
-at org.testng.TestNG.run(TestNG.java:1101)
-at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-]]>
-            </full-stacktrace>
-          </exception> <!-- java.lang.AssertionError -->
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- login_withWrongPassword_returns400 -->
-        <test-method signature="productSearch_withNoMatches_returnsEmptyResults()[pri:0, instance:com.automation.api.tests.negative.NegativeCasesTest@6150c3ec]" started-at="2026-06-16T17:27:26 EEST" name="productSearch_withNoMatches_returnsEmptyResults" description="Searching for a product that doesn&#039;t exist returns an empty result set, not an error" finished-at="2026-06-16T17:27:27 EEST" duration-ms="608" status="FAIL">
-          <exception class="java.lang.IllegalStateException">
-            <message>
-              <![CDATA[Login failed: 302 - <!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
-<html><head>
-<title>302 Found</title>
-</head><body>
-<h1>Found</h1>
-<p>The document has moved <a href="https://rahulshettyacademy.com/client/#/auth/login">here</a>.</p>
-<hr>
-<address>Apache/2.4.52 (Ubuntu) Server at rahulshettyacademy.com Port 443</address>
-</body></html>
-]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[java.lang.IllegalStateException: Login failed: 302 - <!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
-<html><head>
-<title>302 Found</title>
-</head><body>
-<h1>Found</h1>
-<p>The document has moved <a href="https://rahulshettyacademy.com/client/#/auth/login">here</a>.</p>
-<hr>
-<address>Apache/2.4.52 (Ubuntu) Server at rahulshettyacademy.com Port 443</address>
-</body></html>
-
-at com.automation.api.auth.SessionTokenManager.login(SessionTokenManager.java:71)
-at com.automation.api.auth.SessionTokenManager.getToken(SessionTokenManager.java:46)
-at com.automation.api.client.ApiClient.authenticatedRequest(ApiClient.java:24)
-at com.automation.api.base.BaseTest.authSpec(BaseTest.java:26)
-at com.automation.api.tests.negative.NegativeCasesTest.productSearch_withNoMatches_returnsEmptyResults(NegativeCasesTest.java:53)
-at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
-at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
-at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-at org.testng.TestRunner.privateRun(TestRunner.java:819)
-at org.testng.TestRunner.run(TestRunner.java:619)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
-at org.testng.SuiteRunner.run(SuiteRunner.java:336)
-at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
-at org.testng.TestNG.runSuites(TestNG.java:1134)
-at org.testng.TestNG.run(TestNG.java:1101)
-at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-]]>
-            </full-stacktrace>
-          </exception> <!-- java.lang.IllegalStateException -->
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- productSearch_withNoMatches_returnsEmptyResults -->
-      </class> <!-- com.automation.api.tests.negative.NegativeCasesTest -->
-    </test> <!-- Negative Cases -->
-    <test started-at="2026-06-16T17:27:27 EEST" name="Order Chain" finished-at="2026-06-16T17:27:27 EEST" duration-ms="681">
-      <class name="com.automation.api.tests.chain.OrderChainTest">
-        <test-method is-config="true" signature="globalSetup()[pri:0, instance:com.automation.api.tests.chain.OrderChainTest@3fc2959f]" started-at="2026-06-16T17:27:18 EEST" name="globalSetup" finished-at="2026-06-16T17:27:18 EEST" duration-ms="643" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- globalSetup -->
-        <test-method signature="step1_searchProduct()[pri:1, instance:com.automation.api.tests.chain.OrderChainTest@3fc2959f]" started-at="2026-06-16T17:27:27 EEST" name="step1_searchProduct" description="Step 1: search for a product to order" finished-at="2026-06-16T17:27:27 EEST" duration-ms="653" status="FAIL">
-          <exception class="java.lang.IllegalStateException">
-            <message>
-              <![CDATA[Login failed: 302 - <!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
-<html><head>
-<title>302 Found</title>
-</head><body>
-<h1>Found</h1>
-<p>The document has moved <a href="https://rahulshettyacademy.com/client/#/auth/login">here</a>.</p>
-<hr>
-<address>Apache/2.4.52 (Ubuntu) Server at rahulshettyacademy.com Port 443</address>
-</body></html>
-]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[java.lang.IllegalStateException: Login failed: 302 - <!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
-<html><head>
-<title>302 Found</title>
-</head><body>
-<h1>Found</h1>
-<p>The document has moved <a href="https://rahulshettyacademy.com/client/#/auth/login">here</a>.</p>
-<hr>
-<address>Apache/2.4.52 (Ubuntu) Server at rahulshettyacademy.com Port 443</address>
-</body></html>
-
-at com.automation.api.auth.SessionTokenManager.login(SessionTokenManager.java:71)
-at com.automation.api.auth.SessionTokenManager.getToken(SessionTokenManager.java:46)
-at com.automation.api.client.ApiClient.authenticatedRequest(ApiClient.java:24)
-at com.automation.api.base.BaseTest.authSpec(BaseTest.java:26)
-at com.automation.api.base.BaseTest.searchFirstProductId(BaseTest.java:40)
-at com.automation.api.tests.chain.OrderChainTest.step1_searchProduct(OrderChainTest.java:26)
-at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
-at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
-at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-at org.testng.TestRunner.privateRun(TestRunner.java:819)
-at org.testng.TestRunner.run(TestRunner.java:619)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
-at org.testng.SuiteRunner.run(SuiteRunner.java:336)
-at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
-at org.testng.TestNG.runSuites(TestNG.java:1134)
-at org.testng.TestNG.run(TestNG.java:1101)
-at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-]]>
-            </full-stacktrace>
-          </exception> <!-- java.lang.IllegalStateException -->
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- step1_searchProduct -->
-        <test-method signature="step2_createOrder()[pri:2, instance:com.automation.api.tests.chain.OrderChainTest@3fc2959f]" started-at="2026-06-16T17:27:27 EEST" name="step2_createOrder" description="Step 2: add to cart and create the order, capturing its ID" finished-at="2026-06-16T17:27:27 EEST" depends-on-methods="com.automation.api.tests.chain.OrderChainTest.step1_searchProduct" duration-ms="0" status="SKIP">
-          <exception class="java.lang.Throwable">
-            <message>
-              <![CDATA[Method com.automation.api.tests.chain.OrderChainTest.step2_createOrder() on instance com.automation.api.tests.chain.OrderChainTest@3fc2959f depends on not successfully finished methods 
-[com.automation.api.tests.chain.OrderChainTest.step1_searchProduct() on instance com.automation.api.tests.chain.OrderChainTest@3fc2959f]]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[java.lang.Throwable: Method com.automation.api.tests.chain.OrderChainTest.step2_createOrder() on instance com.automation.api.tests.chain.OrderChainTest@3fc2959f depends on not successfully finished methods 
-[com.automation.api.tests.chain.OrderChainTest.step1_searchProduct() on instance com.automation.api.tests.chain.OrderChainTest@3fc2959f]
-at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:157)
-at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-at org.testng.TestRunner.privateRun(TestRunner.java:819)
-at org.testng.TestRunner.run(TestRunner.java:619)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
-at org.testng.SuiteRunner.run(SuiteRunner.java:336)
-at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
-at org.testng.TestNG.runSuites(TestNG.java:1134)
-at org.testng.TestNG.run(TestNG.java:1101)
-at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-]]>
-            </full-stacktrace>
-          </exception> <!-- java.lang.Throwable -->
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- step2_createOrder -->
-        <test-method signature="step3_reuseIdToFetchOrder()[pri:3, instance:com.automation.api.tests.chain.OrderChainTest@3fc2959f]" started-at="2026-06-16T17:27:27 EEST" name="step3_reuseIdToFetchOrder" description="Step 3: reuse the captured order ID to find it in get-orders-detail and assert it matches" finished-at="2026-06-16T17:27:27 EEST" depends-on-methods="com.automation.api.tests.chain.OrderChainTest.step2_createOrder" duration-ms="1" status="SKIP">
-          <exception class="java.lang.Throwable">
-            <message>
-              <![CDATA[Method com.automation.api.tests.chain.OrderChainTest.step3_reuseIdToFetchOrder() on instance com.automation.api.tests.chain.OrderChainTest@3fc2959f depends on not successfully finished methods 
-[com.automation.api.tests.chain.OrderChainTest.step2_createOrder() on instance com.automation.api.tests.chain.OrderChainTest@3fc2959f]]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[java.lang.Throwable: Method com.automation.api.tests.chain.OrderChainTest.step3_reuseIdToFetchOrder() on instance com.automation.api.tests.chain.OrderChainTest@3fc2959f depends on not successfully finished methods 
-[com.automation.api.tests.chain.OrderChainTest.step2_createOrder() on instance com.automation.api.tests.chain.OrderChainTest@3fc2959f]
-at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:157)
-at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-at org.testng.TestRunner.privateRun(TestRunner.java:819)
-at org.testng.TestRunner.run(TestRunner.java:619)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
-at org.testng.SuiteRunner.run(SuiteRunner.java:336)
-at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
-at org.testng.TestNG.runSuites(TestNG.java:1134)
-at org.testng.TestNG.run(TestNG.java:1101)
-at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-]]>
-            </full-stacktrace>
-          </exception> <!-- java.lang.Throwable -->
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- step3_reuseIdToFetchOrder -->
-        <test-method signature="step4_cleanupDeletesOrder()[pri:4, instance:com.automation.api.tests.chain.OrderChainTest@3fc2959f]" started-at="2026-06-16T17:27:27 EEST" name="step4_cleanupDeletesOrder" description="Step 4: cleanup - delete the order regardless of prior step outcome" finished-at="2026-06-16T17:27:27 EEST" depends-on-methods="com.automation.api.tests.chain.OrderChainTest.step3_reuseIdToFetchOrder" duration-ms="7" status="FAIL">
-          <exception class="java.lang.AssertionError">
-            <message>
-              <![CDATA[No order ID was captured in step 2, nothing to clean up expected object to not be null]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[java.lang.AssertionError: No order ID was captured in step 2, nothing to clean up expected object to not be null
-at org.testng.Assert.fail(Assert.java:111)
-at org.testng.Assert.assertNotNull(Assert.java:1484)
-at com.automation.api.tests.chain.OrderChainTest.step4_cleanupDeletesOrder(OrderChainTest.java:53)
-at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
-at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
-at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-at org.testng.TestRunner.privateRun(TestRunner.java:819)
-at org.testng.TestRunner.run(TestRunner.java:619)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
-at org.testng.SuiteRunner.run(SuiteRunner.java:336)
-at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
-at org.testng.TestNG.runSuites(TestNG.java:1134)
-at org.testng.TestNG.run(TestNG.java:1101)
-at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-]]>
-            </full-stacktrace>
-          </exception> <!-- java.lang.AssertionError -->
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- step4_cleanupDeletesOrder -->
-        <test-method signature="step5_verifyCleanupTookEffect()[pri:5, instance:com.automation.api.tests.chain.OrderChainTest@3fc2959f]" started-at="2026-06-16T17:27:27 EEST" name="step5_verifyCleanupTookEffect" description="Step 5: verify the cleanup actually removed the order" finished-at="2026-06-16T17:27:27 EEST" depends-on-methods="com.automation.api.tests.chain.OrderChainTest.step4_cleanupDeletesOrder" duration-ms="0" status="SKIP">
-          <exception class="java.lang.Throwable">
-            <message>
-              <![CDATA[Method com.automation.api.tests.chain.OrderChainTest.step5_verifyCleanupTookEffect() on instance com.automation.api.tests.chain.OrderChainTest@3fc2959f depends on not successfully finished methods 
-[com.automation.api.tests.chain.OrderChainTest.step4_cleanupDeletesOrder() on instance com.automation.api.tests.chain.OrderChainTest@3fc2959f]]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[java.lang.Throwable: Method com.automation.api.tests.chain.OrderChainTest.step5_verifyCleanupTookEffect() on instance com.automation.api.tests.chain.OrderChainTest@3fc2959f depends on not successfully finished methods 
-[com.automation.api.tests.chain.OrderChainTest.step4_cleanupDeletesOrder() on instance com.automation.api.tests.chain.OrderChainTest@3fc2959f]
-at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:157)
-at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-at org.testng.TestRunner.privateRun(TestRunner.java:819)
-at org.testng.TestRunner.run(TestRunner.java:619)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
-at org.testng.SuiteRunner.run(SuiteRunner.java:336)
-at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
-at org.testng.TestNG.runSuites(TestNG.java:1134)
-at org.testng.TestNG.run(TestNG.java:1101)
-at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-]]>
-            </full-stacktrace>
-          </exception> <!-- java.lang.Throwable -->
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- step5_verifyCleanupTookEffect -->
-      </class> <!-- com.automation.api.tests.chain.OrderChainTest -->
-    </test> <!-- Order Chain -->
-  </suite> <!-- API CRUD Suite -->
+        </test-method> <!-- getCourseDetailsUsingCentralTokenTest -->
+      </class> <!-- com.alikhaled.qaframework.suites.SecuredCourseEndpointTest -->
+    </test> <!-- OAuth2 Secured Endpoint Scenarios -->
+  </suite> <!-- Places and OAuth2 API Regression Suite -->
 </testng-results>

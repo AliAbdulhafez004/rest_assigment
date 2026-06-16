@@ -1,0 +1,9 @@
+{
+  "$comment": "Validates the response from PUT /maps/api/place/update/json - just a confirmation message.",
+  "type": "object",
+  "required": ["msg"],
+  "properties": {
+    "msg": { "type": "string" }
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,13 @@
+{
+  "$comment": "Validates the response from POST /maps/api/place/add/json - confirms the API echoed back a generated place_id and the supporting OK status fields.",
+  "type": "object",
+  "required": ["status", "place_id", "scope", "reference", "id"],
+  "properties": {
+    "status": { "type": "string" },
+    "place_id": { "type": "string" },
+    "scope": { "type": "string" },
+    "reference": { "type": "string" },
+    "id": { "type": "string" }
+  },
+  "additionalProperties": true
+}

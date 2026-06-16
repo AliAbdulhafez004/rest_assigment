@@ -1,0 +1,16 @@
+{
+  "$comment": "Validates the response from GET /maps/api/place/get/json - the full set of fields describing a single place.",
+  "type": "object",
+  "required": ["location", "accuracy", "name", "phone_number", "address", "types", "website", "language"],
+  "properties": {
+    "location": { "type": "object" },
+    "accuracy": { "type": "string" },
+    "name": { "type": "string" },
+    "phone_number": { "type": "string" },
+    "address": { "type": "string" },
+    "types": { "type": "string" },
+    "website": { "type": "string" },
+    "language": { "type": "string" }
+  },
+  "additionalProperties": true
+}

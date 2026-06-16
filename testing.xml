@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    regression-suite.xml
+    TestNG suite definition. No DOCTYPE declaration here on purpose:
+    Eclipse's XML validator tries to fetch the external testng DTD over
+    the network to validate this file, and if it can't reach the
+    internet, it floods every line with false-positive error markers.
+    Omitting the DOCTYPE avoids that entirely; TestNG itself doesn't
+    need it to run.
+-->
+<suite name="Places and OAuth2 API Regression Suite">
+
+    <test name="Place CRUD Lifecycle and Chaining">
+        <classes>
+            <class name="com.alikhaled.qaframework.suites.PlaceLifecycleTest"/>
+        </classes>
+    </test>
+
+    <test name="Place Negative and Boundary Scenarios">
+        <classes>
+            <class name="com.alikhaled.qaframework.suites.PlaceNegativeScenarioTest"/>
+        </classes>
+    </test>
+
+    <test name="OAuth2 Secured Endpoint Scenarios">
+        <classes>
+            <class name="com.alikhaled.qaframework.suites.SecuredCourseEndpointTest"/>
+        </classes>
+    </test>
+
+</suite>

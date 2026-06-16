@@ -1,32 +1,30 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<project xmlns="http://maven.apache.org/POM/4.0.0"
-         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+<project xmlns="http://maven.apache.org/POM/4.0.0">
     <modelVersion>4.0.0</modelVersion>
 
-    <groupId>com.automation</groupId>
-    <artifactId>automation-assigments-practice</artifactId>
-    <version>1.0.0</version>
-    <packaging>jar</packaging>
+    <!-- Personalised project coordinates rather than a generic placeholder groupId. -->
+    <groupId>com.alikhaled.qaframework</groupId>
+    <artifactId>places-oauth-test-framework</artifactId>
+    <version>1.0-SNAPSHOT</version>
 
     <properties>
         <maven.compiler.source>17</maven.compiler.source>
         <maven.compiler.target>17</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <rest-assured.version>5.4.0</rest-assured.version>
-        <testng.version>7.9.0</testng.version>
+        <rest-assured.version>5.5.0</rest-assured.version>
+        <testng.version>7.10.2</testng.version>
         <jackson.version>2.17.0</jackson.version>
     </properties>
 
     <dependencies>
-        <!-- Core HTTP/API testing -->
+        <!-- Core HTTP request/response handling and fluent assertions. -->
         <dependency>
             <groupId>io.rest-assured</groupId>
             <artifactId>rest-assured</artifactId>
             <version>${rest-assured.version}</version>
+            <scope>test</scope>
         </dependency>
 
-        <!-- JSON schema assertions -->
+        <!-- Enables matchesJsonSchemaInClasspath(...) for JSON-schema body assertions. -->
         <dependency>
             <groupId>io.rest-assured</groupId>
             <artifactId>json-schema-validator</artifactId>
@@ -34,7 +32,7 @@
             <scope>test</scope>
         </dependency>
 
-        <!-- Test runner -->
+        <!-- TestNG runner: annotations, dependsOnMethods chaining, SkipException, etc. -->
         <dependency>
             <groupId>org.testng</groupId>
             <artifactId>testng</artifactId>
@@ -42,29 +40,30 @@
             <scope>test</scope>
         </dependency>
 
-        <!-- Kept for any future POJO serialization needs; not required by the current raw-JSON-body tests -->
+        <!--
+            Declared explicitly rather than relying on it arriving as a
+            transitive dependency of json-schema-validator. PlaceApiGateway.addPlace()
+            serialises a raw POJO (PlaceCreationPayload) into the request body,
+            and RestAssured needs a JSON mapper on the classpath to do that.
+        -->
         <dependency>
             <groupId>com.fasterxml.jackson.core</groupId>
             <artifactId>jackson-databind</artifactId>
             <version>${jackson.version}</version>
+            <scope>test</scope>
         </dependency>
     </dependencies>
 
     <build>
         <plugins>
-            <plugin>
-                <groupId>org.apache.maven.plugins</groupId>
-                <artifactId>maven-compiler-plugin</artifactId>
-                <version>3.13.0</version>
-            </plugin>
-
+            <!-- Points the Maven test phase at our custom-named TestNG suite file. -->
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-surefire-plugin</artifactId>
                 <version>3.2.5</version>
                 <configuration>
                     <suiteXmlFiles>
-                        <suiteXmlFile>testng.xml</suiteXmlFile>
+                        <suiteXmlFile>regression-suite.xml</suiteXmlFile>
                     </suiteXmlFiles>
                 </configuration>
             </plugin>
